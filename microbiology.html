@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="th" data-theme="light" data-template="bio-teal">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Module 1: จุลชีววิทยาทางอาหาร การเน่าเสีย และโรคอาหาร | 326-321 ม.อ.</title>
+  <script>
+    (function(){
+      var h=document.documentElement;
+      var t=localStorage.getItem('psu326_theme'); if(t) h.setAttribute('data-theme',t);
+      var p=localStorage.getItem('psu326_template'); if(p) h.setAttribute('data-template',p);
+      var l=localStorage.getItem('psu326_lang'); if(l) h.setAttribute('lang',l);
+      var f=localStorage.getItem('psu326_fontIdx');
+      var s=[14.5,16,18,20]; if(f!==null && s[f]) h.style.fontSize=s[f]+'px';
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Sans+Thai:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="utility-bar">
+      <div class="utility-inner">
+        <div class="utility-meta">
+          <span>🔬</span>
+          <span data-i18n="util.meta">คณะวิทยาศาสตร์ ม.สงขลานครินทร์ • หลักสูตรจุลชีววิทยา ชั้นปีที่ 3–4</span>
+        </div>
+        <div class="utility-controls">
+          <div class="ctrl-group">
+            <span class="ctrl-label" data-i18n="util.template">ธีมเว็บ:</span>
+            <select id="templateSelect" class="ctrl-select" aria-label="เลือก Template">
+              <option value="bio-teal" data-i18n="util.tpl.bioteal">Bio-Teal Lab</option>
+              <option value="gram-stain" data-i18n="util.tpl.gram">Gram Stain</option>
+              <option value="biosafety-pro" data-i18n="util.tpl.biosafety">Biosafety Pro</option>
+            </select>
+          </div>
+          <div class="ctrl-group">
+            <button type="button" id="themeToggle" class="ctrl-btn">☀️ <span>กลางวัน</span></button>
+          </div>
+          <div class="ctrl-group">
+            <button type="button" id="langThBtn" class="ctrl-btn active">TH</button>
+            <button type="button" id="langEnBtn" class="ctrl-btn">EN</button>
+          </div>
+          <div class="ctrl-group">
+            <button type="button" id="fontDecBtn" class="ctrl-btn">A-</button>
+            <button type="button" id="fontResetBtn" class="ctrl-btn">A (100%)</button>
+            <button type="button" id="fontIncBtn" class="ctrl-btn">A+</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <nav class="nav-container" aria-label="เมนูหลัก">
+      <a class="brand" href="index.html">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"></circle>
+            <circle cx="9.5" cy="10" r="1.5" fill="currentColor"></circle>
+            <circle cx="14.5" cy="13.5" r="2" fill="currentColor"></circle>
+            <path d="M13 7.5c1.5 0 2.5 1 2.5 2.5"></path>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title" data-i18n="brand.title">326-321 จุลชีววิทยาทางอาหารและระบบความปลอดภัย</span>
+          <span class="brand-sub" data-i18n="brand.sub">หลักสูตรจุลชีววิทยา คณะวิทยาศาสตร์ ม.อ.</span>
+        </span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="เปิดเมนู" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" data-i18n="nav.home">หน้าหลัก</a></li>
+        <li><a href="microbiology.html" class="active" data-i18n="nav.micro">จุลชีววิทยาและโรคอาหาร</a></li>
+        <li><a href="safety-systems.html" data-i18n="nav.safety">ระบบความปลอดภัย &amp; ควบคุมเชื้อ</a></li>
+        <li><a href="fermentation.html" data-i18n="nav.ferment">อาหารหมัก &amp; สารเชิงหน้าที่</a></li>
+        <li><a href="schedule-lab.html" data-i18n="nav.schedule">ตารางสอน ปฏิบัติการ &amp; Quiz</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero hero-compact">
+    <svg class="hero-microbe-art" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+      <circle cx="100" cy="100" r="88" stroke="currentColor" stroke-width="2" stroke-dasharray="6 4"/>
+      <ellipse cx="78" cy="82" rx="20" ry="9" transform="rotate(-20 78 82)" stroke="currentColor" stroke-width="2.5"/>
+      <circle cx="124" cy="118" r="12" stroke="currentColor" stroke-width="2.5"/>
+      <circle cx="136" cy="80" r="6" stroke="currentColor" stroke-width="2"/>
+    </svg>
+    <div class="hero-inner">
+      <div class="pill-row">
+        <span class="hero-pill">Part 1 (Hrs 1–6)</span>
+        <span class="hero-pill">Part 3 (Hrs 17–21)</span>
+        <span class="hero-pill">Part 4 (Hrs 22–29)</span>
+        <span class="hero-pill">Labs 2, 3, 9–14</span>
+      </div>
+      <h1 data-i18n="mic.hero.h">จุลชีววิทยาทางอาหาร การเน่าเสีย และโรคติดต่อทางอาหาร</h1>
+      <p class="hero-en">Food Ecosystems, Intrinsic/Extrinsic Factors, Microbial Spoilage &amp; Pathogen Detection</p>
+      <p class="hero-desc" data-i18n="mic.hero.desc">
+        ครอบคลุมตั้งแต่ระบบนิเวศวิทยาของจุลินทรีย์ในอาหาร ปัจจัยควบคุมการเจริญ กลไกการเสื่อมเสียในอาหารแต่ละกลุ่ม
+        พยาธิกำเนิดของแบคทีเรียก่อโรคทางเดินอาหาร ไปจนถึงแผนการสุ่มตัวอย่าง วิธีตรวจวิเคราะห์มาตรฐาน และวิธีรวดเร็ว (Rapid Methods)
+      </p>
+    </div>
+  </section>
+
+  <div class="quick-nav">
+    <div class="quick-nav-inner">
+      <span class="quick-nav-label">Jump to:</span>
+      <a href="#part1" class="chip-link" data-i18n="mic.q1">Part 1: ปัจจัยการเจริญ &amp; แหล่งปนเปื้อน</a>
+      <a href="#growth-sim" class="chip-link" data-i18n="mic.q2">Interactive: ตัวจำลอง pH / a<sub>w</sub> / อุณหภูมิ</a>
+      <a href="#part3" class="chip-link" data-i18n="mic.q3">Part 3: การเน่าเสียของอาหาร</a>
+      <a href="#part4" class="chip-link" data-i18n="mic.q4">Part 4: โรคทางอาหาร &amp; เชื้อก่อโรค</a>
+      <a href="#detection" class="chip-link" data-i18n="mic.q5">การสุ่มตัวอย่าง &amp; Rapid Methods</a>
+    </div>
+  </div>
+
+  <main class="container">
+
+    <!-- PART 1 -->
+    <section class="section" id="part1">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">Part 1 • Lecture Hrs 1–6 (ผศ.ดร.สาวิตรี / ผศ.ดร.วิลานี)</span>
+          <h2 data-i18n="mic.p1.h">บทนำ แหล่งปนเปื้อน และปัจจัยที่มีผลต่อการเจริญของจุลินทรีย์</h2>
+        </div>
+        <span class="badge badge-teal">Midterm Scope: Hrs 2–5</span>
+      </div>
+
+      <div class="grid-3" style="margin-bottom:1.5rem;">
+        <div class="card card-accent-teal">
+          <h3>แหล่งปนเปื้อนหลัก (Sources)</h3>
+          <ul style="font-size:0.9rem; color:var(--text-muted); margin-bottom:0;">
+            <li><strong>ดินและน้ำ:</strong> สปอร์ของ <em>Bacillus</em>, <em>Clostridium</em>, <em>Pseudomonas</em>, เชื้อในน้ำทะเลเช่น <em>Vibrio</em> spp.</li>
+            <li><strong>พืชและผิวผลไม้:</strong> Lactic acid bacteria (LAB), <em>Erwinia</em>/<em>Pectobacterium</em>, ยีสต์และรา (<em>Aspergillus</em>, <em>Penicillium</em>)</li>
+            <li><strong>ทางเดินอาหารสัตว์และคน:</strong> <em>Salmonella</em>, <em>Campylobacter</em>, <em>E. coli</em>, Coliforms, <em>Enterococcus</em></li>
+            <li><strong>ผู้สัมผัสอาหารและสิ่งแวดล้อม:</strong> <em>Staphylococcus aureus</em> (โพรงจมูก/ผิวหนัง), <em>Listeria monocytogenes</em> (ท่อระบายน้ำ/พื้นเปียกโรงงาน)</li>
+          </ul>
+        </div>
+
+        <div class="card card-accent-navy">
+          <h3>ปัจจัยภายในอาหาร (Intrinsic Factors)</h3>
+          <ul style="font-size:0.9rem; color:var(--text-muted); margin-bottom:0;">
+            <li><strong>Water Activity (a<sub>w</sub>):</strong> น้ำอิสระที่จุลินทรีย์ใช้ได้ (a<sub>w</sub> = p/p<sub>0</sub>) แบคทีเรียทั่วไป &ge; 0.91, ยีสต์ &ge; 0.88, รา &ge; 0.80, Halophiles/Xerophiles 0.61–0.75</li>
+            <li><strong>pH &amp; Acidity:</strong> กรดอินทรีย์ (Acetic, Lactic) มีฤทธิ์ยับยั้งสูงกว่ากรดอนินทรีย์เพราะอยู่ในรูป undissociated form ที่แพร่เข้าเซลล์ได้</li>
+            <li><strong>Redox Potential (E<sub>h</sub>):</strong> Aerobes (+E<sub>h</sub>) vs. Anaerobes (-E<sub>h</sub> เช่น ภายในอาหารกระป๋อง/เนื้อก้อนใหญ่)</li>
+            <li><strong>สารต้านจุลชีพธรรมชาติ:</strong> Lysozyme (ไข่ขาว), Lactoperoxidase/Lactoferrin (น้ำนม), Allicin (กระเทียม), Eugenol (กานพลู)</li>
+          </ul>
+        </div>
+
+        <div class="card card-accent-emerald">
+          <h3>ปัจจัยภายนอกและแฝง (Extrinsic &amp; Implicit)</h3>
+          <ul style="font-size:0.9rem; color:var(--text-muted); margin-bottom:0;">
+            <li><strong>อุณหภูมิการเก็บรักษา:</strong> Psychrotrophs (0–7°C เช่น <em>Pseudomonas</em>, <em>L. monocytogenes</em>), Mesophiles (20–45°C), Thermophiles (55–65°C)</li>
+            <li><strong>ความชื้นสัมพัทธ์ (RH):</strong> RH สูงทำให้ผิวอาหารแห้งดูดความชื้นจนค่า a<sub>w</sub> ผิวหน้าสูงขึ้น</li>
+            <li><strong>บรรยากาศ (Gas Atmosphere):</strong> CO<sub>2</sub> ใน MAP (Modified Atmosphere Packaging) ยับยั้งเชื้อใช้ออกซิเจนโดยสร้างกรดคาร์บอนิกและรบกวนเมแทบอลิซึม</li>
+            <li><strong>Implicit Factors:</strong> Synergism, Antagonism (เช่น LAB สร้างแบคทีริโอซิน/กรดแล็กติกยับยั้งเชื้อก่อโรค)</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Interactive Microbial Growth Boundary Simulator -->
+      <div class="lab-panel" id="growth-sim">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.75rem; margin-bottom:1rem;">
+          <div>
+            <span class="section-tag">Interactive Microbial Ecology Simulator</span>
+            <h3 style="margin-bottom:0;" data-i18n="mic.sim.h">ตัวจำลองสภาวะอาหาร: อุณหภูมิ, ค่า pH และ Water Activity (a<sub>w</sub>)</h3>
+          </div>
+          <span class="badge badge-navy" id="simZoneBadge">Danger Zone</span>
+        </div>
+
+        <div class="grid-3">
+          <div class="range-group">
+            <div class="range-label">
+              <span>Temperature (°C)</span>
+              <span class="mono" id="simTempVal">25 °C</span>
+            </div>
+            <input type="range" id="simTemp" min="-18" max="75" value="25" step="1">
+            <div class="temp-meter">
+              <div class="temp-marker" id="tempMarker" style="left: 46%;"></div>
+            </div>
+            <div style="display:flex; justify-content:space-between; font-size:0.75rem; color:var(--text-light);">
+              <span>-18°C Frozen</span><span>5°C Chill</span><span>60°C Hot</span><span>75°C</span>
+            </div>
+          </div>
+
+          <div class="range-group">
+            <div class="range-label">
+              <span>pH Value</span>
+              <span class="mono" id="simPhVal">6.5</span>
+            </div>
+            <input type="range" id="simPh" min="2.5" max="8.5" value="6.5" step="0.1">
+            <p style="font-size:0.78rem; color:var(--text-light); margin-top:0.35rem;">
+              Canned food threshold: <strong>pH 4.6</strong> (Low-acid &gt; 4.6 vs. High-acid &le; 4.6)
+            </p>
+          </div>
+
+          <div class="range-group">
+            <div class="range-label">
+              <span>Water Activity (a<sub>w</sub>)</span>
+              <span class="mono" id="simAwVal">0.98</span>
+            </div>
+            <input type="range" id="simAw" min="0.60" max="1.00" value="0.98" step="0.01">
+            <p style="font-size:0.78rem; color:var(--text-light); margin-top:0.35rem;">
+              Bacterial pathogen cutoff: <strong>a<sub>w</sub> &lt; 0.85</strong> (<em>S. aureus</em> aerobic min ~0.86)
+            </p>
+          </div>
+        </div>
+
+        <div class="callout" id="simResultBox" style="margin-top:0.75rem; margin-bottom:0;">
+          <div class="callout-title" id="simSummaryTitle">ผลการประเมินสภาวะการเจริญของจุลินทรีย์</div>
+          <p id="simSummaryText" style="font-size:0.9rem; margin-bottom:0.5rem;"></p>
+          <div id="simPathogenChips" style="display:flex; flex-wrap:wrap; gap:0.4rem;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PART 3 -->
+    <section class="section" id="part3">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">Part 3 • Lecture Hrs 17–21 (ผศ.ดร.สาวิตรี)</span>
+          <h2 data-i18n="mic.p3.h">การเน่าเสียของอาหารโดยจุลินทรีย์ (Microbial Food Spoilage)</h2>
+        </div>
+        <span class="badge badge-teal">Labs 9 &amp; 10</span>
+      </div>
+
+      <div class="callout callout-navy">
+        <div class="callout-title">หลักการทั่วไปของการเน่าเสีย (General Principles of Food Spoilage)</div>
+        <p style="font-size:0.92rem; margin-bottom:0;">
+          การเน่าเสียเกิดขึ้นเมื่อจุลินทรีย์เจริญจนมีจำนวนมากพอ (มักประมาณ 10<sup>6</sup>–10<sup>8</sup> CFU/g หรือ CFU/mL) และผลิตเอนไซม์นอกเซลล์ (Proteases, Lipases, Carbohydrases, Pectinases)
+          ย่อยสลายองค์ประกอบอาหาร เกิดเมแทบอไลต์ที่เปลี่ยนกลิ่น รส สี เนื้อสัมผัส หรือเกิดเมือก/แก๊ส เช่น H<sub>2</sub>S, NH<sub>3</sub>, Indole, Trimethylamine (TMA), Biogenic amines (Putrescine, Cadaverine), Diacetyl และกรดอินทรีย์
+        </p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>กลุ่มอาหาร (ชั่วโมงที่ 17–20)</th>
+              <th>ลักษณะจำเพาะ (pH / a<sub>w</sub> / องค์ประกอบ)</th>
+              <th>จุลินทรีย์ก่อการเน่าเสียที่สำคัญ</th>
+              <th>ลักษณะการเสื่อมเสียทางประสาทสัมผัส</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>ธัญพืช น้ำตาล และผลิตภัณฑ์</strong></td>
+              <td>a<sub>w</sub> ต่ำ (0.60–0.85) ยกเว้นขนมปัง (a<sub>w</sub> ~0.95)</td>
+              <td>รา (<em>Aspergillus</em>, <em>Penicillium</em>, <em>Rhizopus</em>), <em>Bacillus subtilis</em>, Osmophilic yeasts (<em>Zygosaccharomyces rouxii</em>), <em>Leuconostoc</em></td>
+              <td>ขนมปังเกิดเส้นใยเหนียว (Ropy bread จากสปอร์ <em>Bacillus</em>), ราขึ้นผิวหน้า, น้ำเชื่อมหมักเป็นฟอง/เมือก (Dextran)</td>
+            </tr>
+            <tr>
+              <td><strong>ผักและผลไม้</strong></td>
+              <td>ผัก: pH 5.0–7.0<br>ผลไม้: pH 2.5–4.5 (กรดสูง)</td>
+              <td>ผัก: <em>Pectobacterium carotovorum</em> (<em>Erwinia</em>), <em>Pseudomonas</em><br>ผลไม้: <em>Botrytis</em>, <em>Penicillium</em>, <em>Rhizopus</em>, Yeasts</td>
+              <td>ผักเน่าเละ (Bacterial soft rot จากเอนไซม์ Pectinase), ผลไม้เกิดจุดราเน่า (Mold rot) และหมักเกิดแอลกอฮอล์</td>
+            </tr>
+            <tr>
+              <td><strong>เนื้อสัตว์ ผลิตภัณฑ์เนื้อ และน้ำนม</strong></td>
+              <td>pH 5.5–6.8, a<sub>w</sub> &gt; 0.98, โปรตีนและไขมันสูง</td>
+              <td>เนื้อสดแช่เย็น: <em>Pseudomonas</em>, <em>Brochothrix thermosphacta</em>, <em>Acinetobacter</em><br>น้ำนม: <em>Lactococcus</em>, <em>Pseudomonas</em>, Coliforms</td>
+              <td>เนื้อเกิดเมือกและกลิ่นเหม็น (Putrefaction/TVB-N), นมเปรี้ยวตกตะกอนโปรตีน (Curdling), รสขมจาก Psychrotrophs (Heat-stable protease/lipase)</td>
+            </tr>
+            <tr>
+              <td><strong>สัตว์ปีก ไข่ ปลา และอาหารทะเล</strong></td>
+              <td>เนื้อปลา pH สูงหลังตาย (6.2–6.5), มี TMAO และกรดอะมิโนอิสระมาก</td>
+              <td>สัตว์ปีก/ไข่: <em>Pseudomonas</em>, <em>Proteus</em> (Black/Green rot)<br>ปลา/ทะเล: <em>Shewanella putrefaciens</em>, <em>Photobacterium phosphoreum</em></td>
+              <td>รีดิวซ์ TMAO เป็น Trimethylamine (TMA) เกิดกลิ่นคาวจัดและ H<sub>2</sub>S ในอาหารทะเลแช่เย็น</td>
+            </tr>
+            <tr>
+              <td><strong>อาหารกระป๋อง (Canned Food)</strong></td>
+              <td>สภาวะไร้ออกซิเจน แบ่งเป็น Low-acid (pH &gt; 4.6) และ High-acid (pH &le; 4.6)</td>
+              <td>
+                • <strong>Flat Sour:</strong> <em>Geobacillus stearothermophilus</em><br>
+                • <strong>TA Spoilage:</strong> <em>Thermoanaerobacterium thermosaccharolyticum</em><br>
+                • <strong>Sulfide Stinker:</strong> <em>Desulfotomaculum nigrificans</em><br>
+                • <strong>Mesophilic Putrefactive:</strong> <em>Clostridium</em> spp.
+              </td>
+              <td>Flat sour กระป๋องไม่บวมแต่เปรี้ยว; TA กระป๋องบวมมากจาก H<sub>2</sub>/CO<sub>2</sub>; Sulfide stinker กระป๋องดำกลิ่นไข่เน่า (H<sub>2</sub>S)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- PART 4 -->
+    <section class="section" id="part4">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">Part 4 • Lecture Hrs 22–29 (ผศ.ดร.สาวิตรี / รศ.ดร.พิมลศรี)</span>
+          <h2 data-i18n="mic.p4.h">โรคติดต่อทางอาหารและฐานข้อมูลเชื้อสำคัญ (Foodborne Pathogens)</h2>
+        </div>
+        <span class="badge badge-rose">Labs 11–14</span>
+      </div>
+
+      <div class="grid-3" style="margin-bottom:1.5rem;">
+        <div class="card card-accent-rose">
+          <h4>1. Foodborne Infection (การติดเชื้อ)</h4>
+          <p style="font-size:0.88rem; color:var(--text-muted); margin-bottom:0;">
+            รับประทานเชื้อมีชีวิตเข้าไป เชื้อเพิ่มจำนวนและรุกรานเยื่อบุลำไส้หรือสร้างสารพิษภายในร่างกาย ระยะฟักตัวมักนาน (12–72 ชม.) เช่น <em>Salmonella</em>, <em>Listeria monocytogenes</em>, <em>Vibrio parahaemolyticus</em>
+          </p>
+        </div>
+        <div class="card card-accent-amber">
+          <h4>2. Foodborne Intoxication (อาหารเป็นพิษจากสารพิษ)</h4>
+          <p style="font-size:0.88rem; color:var(--text-muted); margin-bottom:0;">
+            เชื้อสร้าง Exotoxin สะสมไว้ในอาหารก่อนบริโภค แม้อุ่นทำลายเซลล์เชื้อแล้วแต่สารพิษทนความร้อนอาจยังอยู่ (เช่น SE ของ <em>S. aureus</em>, Cereulide ของ <em>B. cereus</em>) ระยะฟักตัวสั้น (1–6 ชม.)
+          </p>
+        </div>
+        <div class="card card-accent-indigo">
+          <h4>3. Toxicoinfection (ติดเชื้อร่วมกับสร้างสารพิษในลำไส้)</h4>
+          <p style="font-size:0.88rem; color:var(--text-muted); margin-bottom:0;">
+            รับประทานเซลล์เชื้อปริมาณมากเข้าไป แล้วเชื้อสร้าง Enterotoxin ในลำไส้เล็กขณะเกิดสปอร์หรือเจริญ เช่น <em>Clostridium perfringens</em>, <em>Bacillus cereus</em> (กลุ่มท้องเสีย), <em>Vibrio cholerae</em>
+          </p>
+        </div>
+      </div>
+
+      <!-- Interactive Pathogen Explorer -->
+      <div class="lab-panel" style="margin-bottom:2rem;">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.75rem; margin-bottom:0.85rem;">
+          <div>
+            <span class="section-tag">Interactive Microbe Explorer</span>
+            <h3 style="margin-bottom:0;" data-i18n="mic.exp.h">ฐานข้อมูลจุลินทรีย์ก่อโรคและจุลินทรีย์บ่งชี้ (Lab 11–14)</h3>
+          </div>
+          <input type="search" id="microbeSearch" class="input-control" data-i18n-placeholder="mic.exp.ph" placeholder="ค้นหาชื่อเชื้อ, อาหาร, อาหารเลี้ยงเชื้อ..." style="min-width:260px;">
+        </div>
+
+        <div class="filter-bar" id="microbeFilters">
+          <button class="btn btn-soft active" data-filter="all">All</button>
+          <button class="btn btn-soft" data-filter="infection">Infection</button>
+          <button class="btn btn-soft" data-filter="intoxication">Intoxication</button>
+          <button class="btn btn-soft" data-filter="toxicoinfection">Toxicoinfection</button>
+          <button class="btn btn-soft" data-filter="indicator">Indicator Organisms</button>
+        </div>
+
+        <div class="grid-2" id="microbeGrid"></div>
+      </div>
+
+      <!-- Sampling & Detection -->
+      <div id="detection">
+        <div class="section-header">
+          <div>
+            <span class="section-tag">Microbial Detection • Hrs 24–28</span>
+            <h3 data-i18n="mic.det.h">การสุ่มตัวอย่าง วิธีวิเคราะห์มาตรฐาน และ Rapid Methods</h3>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h4>แผนการสุ่มตัวอย่าง (ICMSF Sampling Plans) &amp; วิธีมาตรฐาน</h4>
+            <ul style="font-size:0.9rem; color:var(--text-muted); margin-bottom:0;">
+              <li><strong>2-Class Attributes Plan (n, c, m):</strong> ใช้กับเชื้อก่อโรคร้ายแรง (Presence/Absence) เช่น <em>Salmonella</em>, <em>L. monocytogenes</em> โดยกำหนด <code>c = 0</code></li>
+              <li><strong>3-Class Attributes Plan (n, c, m, M):</strong> ใช้กับจุลินทรีย์บ่งชี้สุขลักษณะ (APC, Coliforms) แบ่งระดับเป็น ยอมรับ (&le; m), ยอมรับได้แบบมีเงื่อนไข (m ถึง M ไม่เกิน c ตัวอย่าง), และไม่ผ่าน (&gt; M)</li>
+              <li><strong>Standard &amp; Recommended Methods (AOAC, ISO, BAM):</strong> Aerobic Plate Count (APC), Most Probable Number (MPN) สำหรับ Coliforms/<em>E. coli</em>, การทำ Pre-enrichment &rarr; Selective enrichment &rarr; Selective plating &rarr; Biochemical/Serological confirmation</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h4>วิธีตรวจวิเคราะห์แบบรวดเร็ว (Rapid Methods — Hrs 27–28 &amp; Lab 14)</h4>
+            <ul style="font-size:0.9rem; color:var(--text-muted); margin-bottom:0;">
+              <li><strong>Immunomagnetic Separation (IMS):</strong> ใช้เม็ดแม่เหล็กเคลือบแอนติบอดีจำเพาะจับเชื้อเป้าหมาย (เช่น <em>E. coli</em> O157:H7 ใน Lab 14) แยกออกจากพื้นหลังอาหารเพื่อเพิ่มความไวในการเพาะเชื้อหรือ PCR</li>
+              <li><strong>Nucleic Acid-Based:</strong> Real-time qPCR, Multiplex PCR ตรวจจับยีนจำเพาะของเชื้อก่อโรคหลายชนิดพร้อมกันในไม่กี่ชั่วโมง</li>
+              <li><strong>Immunological Methods:</strong> ELISA, Lateral Flow Immunochromatography (Strip test)</li>
+              <li><strong>ATP Bioluminescence &amp; Chromogenic Media:</strong> ใช้ตรวจประเมินความสะอาดพื้นผิวสัมผัสอาหาร (Swab test) ทันที และใช้อาหารเลี้ยงเชื้อเปลี่ยนสีจำเพาะต่อเอนไซม์ (เช่น &beta;-glucuronidase ของ <em>E. coli</em>)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <h3 data-i18n="footer.title">326-321 ชุดวิชาจุลชีววิทยาทางอาหารและระบบความปลอดภัย</h3>
+        <p style="font-size:0.88rem; margin-bottom:0;" data-i18n="footer.program">หลักสูตรจุลชีววิทยา คณะวิทยาศาสตร์ มหาวิทยาลัยสงขลานครินทร์</p>
+      </div>
+      <div>
+        <h4 data-i18n="footer.pages">หน้าบทเรียน</h4>
+        <ul class="footer-links">
+          <li><a href="safety-systems.html" data-i18n="footer.link.safety">ระบบความปลอดภัย &amp; ควบคุมเชื้อ</a></li>
+          <li><a href="fermentation.html" data-i18n="footer.link.ferment">อาหารหมัก &amp; สารเชิงหน้าที่</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer.tools">การเรียนและปฏิบัติการ</h4>
+        <ul class="footer-links">
+          <li><a href="schedule-lab.html" data-i18n="footer.link.lab">ตารางสอน 60 ชม. &amp; 29 ปฏิบัติการ</a></li>
+          <li><a href="schedule-lab.html#quiz-section" data-i18n="footer.link.quiz">แบบทดสอบทบทวนบทเรียน</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>326-321 Food Microbiology and Safety System</span>
+      <span>Faculty of Science, Prince of Songkla University</span>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="th" data-theme="light" data-template="bio-teal">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ตารางสอน 60 ชม. ปฏิบัติการ 29 Lab &amp; แบบทดสอบ | 326-321 ม.อ.</title>
+  <script>
+    (function(){
+      var h=document.documentElement;
+      var t=localStorage.getItem('psu326_theme'); if(t) h.setAttribute('data-theme',t);
+      var p=localStorage.getItem('psu326_template'); if(p) h.setAttribute('data-template',p);
+      var l=localStorage.getItem('psu326_lang'); if(l) h.setAttribute('lang',l);
+      var f=localStorage.getItem('psu326_fontIdx');
+      var s=[14.5,16,18,20]; if(f!==null && s[f]) h.style.fontSize=s[f]+'px';
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Sans+Thai:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="utility-bar">
+      <div class="utility-inner">
+        <div class="utility-meta">
+          <span>🔬</span>
+          <span data-i18n="util.meta">คณะวิทยาศาสตร์ ม.สงขลานครินทร์ • หลักสูตรจุลชีววิทยา ชั้นปีที่ 3–4</span>
+        </div>
+        <div class="utility-controls">
+          <div class="ctrl-group">
+            <span class="ctrl-label" data-i18n="util.template">ธีมเว็บ:</span>
+            <select id="templateSelect" class="ctrl-select" aria-label="เลือก Template">
+              <option value="bio-teal" data-i18n="util.tpl.bioteal">Bio-Teal Lab</option>
+              <option value="gram-stain" data-i18n="util.tpl.gram">Gram Stain</option>
+              <option value="biosafety-pro" data-i18n="util.tpl.biosafety">Biosafety Pro</option>
+            </select>
+          </div>
+          <div class="ctrl-group">
+            <button type="button" id="themeToggle" class="ctrl-btn">☀️ <span>กลางวัน</span></button>
+          </div>
+          <div class="ctrl-group">
+            <button type="button" id="langThBtn" class="ctrl-btn active">TH</button>
+            <button type="button" id="langEnBtn" class="ctrl-btn">EN</button>
+          </div>
+          <div class="ctrl-group">
+            <button type="button" id="fontDecBtn" class="ctrl-btn">A-</button>
+            <button type="button" id="fontResetBtn" class="ctrl-btn">A (100%)</button>
+            <button type="button" id="fontIncBtn" class="ctrl-btn">A+</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <nav class="nav-container" aria-label="เมนูหลัก">
+      <a class="brand" href="index.html">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"></circle>
+            <circle cx="9.5" cy="10" r="1.5" fill="currentColor"></circle>
+            <circle cx="14.5" cy="13.5" r="2" fill="currentColor"></circle>
+            <path d="M13 7.5c1.5 0 2.5 1 2.5 2.5"></path>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title" data-i18n="brand.title">326-321 จุลชีววิทยาทางอาหารและระบบความปลอดภัย</span>
+          <span class="brand-sub" data-i18n="brand.sub">หลักสูตรจุลชีววิทยา คณะวิทยาศาสตร์ ม.อ.</span>
+        </span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="เปิดเมนู" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" data-i18n="nav.home">หน้าหลัก</a></li>
+        <li><a href="microbiology.html" data-i18n="nav.micro">จุลชีววิทยาและโรคอาหาร</a></li>
+        <li><a href="safety-systems.html" data-i18n="nav.safety">ระบบความปลอดภัย &amp; ควบคุมเชื้อ</a></li>
+        <li><a href="fermentation.html" data-i18n="nav.ferment">อาหารหมัก &amp; สารเชิงหน้าที่</a></li>
+        <li><a href="schedule-lab.html" class="active" data-i18n="nav.schedule">ตารางสอน ปฏิบัติการ &amp; Quiz</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero hero-compact">
+    <svg class="hero-microbe-art" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+      <circle cx="100" cy="100" r="88" stroke="currentColor" stroke-width="2" stroke-dasharray="6 4"/>
+      <rect x="65" y="65" width="70" height="70" rx="12" stroke="currentColor" stroke-width="2.5"/>
+      <line x1="65" y1="90" x2="135" y2="90" stroke="currentColor" stroke-width="2"/>
+      <circle cx="88" cy="112" r="6" stroke="currentColor" stroke-width="2"/>
+      <circle cx="112" cy="112" r="6" stroke="currentColor" stroke-width="2"/>
+    </svg>
+    <div class="hero-inner">
+      <div class="pill-row">
+        <span class="hero-pill">Semester 2/2569</span>
+        <span class="hero-pill">60 Lecture Hours (Sci. 604)</span>
+        <span class="hero-pill">28 Sessions / 29 Labs (Sci. 621)</span>
+      </div>
+      <h1 data-i18n="sch.hero.h">ตารางการเรียนการสอน ปฏิบัติการ และคลังแบบทดสอบ</h1>
+      <p class="hero-en">60-Hour Lecture Schedule, 29 Laboratory Sessions, Field Trips &amp; Self-Assessment Quiz</p>
+      <p class="hero-desc" data-i18n="sch.hero.desc">
+        ตรวจสอบตารางเรียนภาคบรรยายครบทั้ง 8 Parts ขอบเขตการสอบทั้ง 3 ครั้ง ตารางปฏิบัติการและทัศนศึกษาโรงงานอุตสาหกรรมอาหาร
+        พร้อมทำแบบทดสอบปรนัยระดับหลักสูตรจุลชีววิทยาเพื่อทบทวนก่อนสอบ
+      </p>
+    </div>
+  </section>
+
+  <div class="quick-nav">
+    <div class="quick-nav-inner">
+      <span class="quick-nav-label">Jump to:</span>
+      <a href="#lecture-schedule" class="chip-link" data-i18n="sch.q1">7.1 ตารางบรรยาย (60 ชม.)</a>
+      <a href="#lab-schedule" class="chip-link" data-i18n="sch.q2">7.2 ตารางปฏิบัติการ (29 Lab)</a>
+      <a href="#quiz-section" class="chip-link" data-i18n="sch.q3">แบบทดสอบทบทวน (12 ข้อ)</a>
+    </div>
+  </div>
+
+  <main class="container">
+
+    <!-- 7.1 LECTURE SCHEDULE -->
+    <section class="section" id="lecture-schedule">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">Section 7.1 • Room Sci. 604 (วท. 604)</span>
+          <h2 data-i18n="sch.lec.h">ตารางการเรียนการสอนภาคบรรยาย (ชั่วโมงที่ 1–60)</h2>
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:0.5rem;">
+          <select id="lecturePartFilter" class="select-control" aria-label="Filter by Part">
+            <option value="all">All Parts (Part 1–8)</option>
+            <option value="Part 1">Part 1: Introduction to Microbes in Foods</option>
+            <option value="Part 2">Part 2: Food Safety System</option>
+            <option value="Part 3">Part 3: Microbial Food Spoilage</option>
+            <option value="Part 4">Part 4: Foodborne Diseases &amp; Detection</option>
+            <option value="Part 5">Part 5: Beneficial Microbial Products</option>
+            <option value="Part 6">Part 6: Control of Microorganisms</option>
+            <option value="Part 7">Part 7: Sanitation &amp; Wastewater</option>
+            <option value="Part 8">Part 8: Fermented Foods</option>
+          </select>
+          <select id="lectureExamFilter" class="select-control" aria-label="Filter by Exam">
+            <option value="all">All Exam Scopes</option>
+            <option value="midterm">Exam 1 (Midterm)</option>
+            <option value="exam2">Exam 2 (Off-schedule)</option>
+            <option value="final">Exam 3 (Final)</option>
+            <option value="brainstorm">Brainstorming (8 sessions)</option>
+          </select>
+        </div>
+      </div>
+
+      <p style="font-size:0.86rem; color:var(--text-light); margin-bottom:0.85rem;">
+        * Sessions marked with <code>*</code> are make-up lectures held during Wednesday lab hours (13.00–14.00).
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Hr</th>
+              <th>Date</th>
+              <th>Time</th>
+              <th>Part</th>
+              <th>Topic</th>
+              <th>Instructor</th>
+              <th>Exam / Activity</th>
+            </tr>
+          </thead>
+          <tbody id="lectureTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 7.2 LAB SCHEDULE -->
+    <section class="section" id="lab-schedule">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">Section 7.2 • Talk Lab Sci. 604 (13.00–14.00) &amp; Lab Sci. 621 (14.00–17.00)</span>
+          <h2 data-i18n="sch.lab.h">ตารางการเรียนการสอนภาคปฏิบัติการ (28 ครั้ง / Lab 1–29)</h2>
+        </div>
+        <div class="filter-bar" id="labFilters" style="margin-bottom:0;">
+          <button class="btn btn-soft active" data-lab="all">All</button>
+          <button class="btn btn-soft" data-lab="analysis">Detection &amp; Microbes</button>
+          <button class="btn btn-soft" data-lab="safety">GHP / HACCP &amp; TDT</button>
+          <button class="btn btn-soft" data-lab="ferment">Fermentation</button>
+          <button class="btn btn-soft" data-lab="field">Field Survey / Trips</button>
+        </div>
+      </div>
+
+      <p style="font-size:0.86rem; color:var(--text-light); margin-bottom:0.85rem;">
+        Note: Each lab session is graded via in-class activities, quizzes, and assignments (12% rubric per lab, weighted 15% of overall course grade).
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Session</th>
+              <th>Date</th>
+              <th>Time</th>
+              <th>Laboratory Topic</th>
+              <th>Category</th>
+              <th>Instructors</th>
+            </tr>
+          </thead>
+          <tbody id="labTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE QUIZ -->
+    <section class="section" id="quiz-section">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">Self-Assessment Quiz • 326-321</span>
+          <h2 data-i18n="sch.quiz.h">แบบทดสอบทบทวนความรู้จุลชีววิทยาทางอาหารและระบบความปลอดภัย</h2>
+        </div>
+        <span class="badge badge-teal" id="quizScoreBadge">ยังไม่ได้ตรวจคำตอบ</span>
+      </div>
+
+      <div id="quizContainer"></div>
+
+      <div style="display:flex; flex-wrap:wrap; gap:0.75rem; align-items:center; margin-top:1.25rem;">
+        <button type="button" class="btn btn-secondary" id="submitQuizBtn">ตรวจคำตอบและดูเฉลย</button>
+        <button type="button" class="btn btn-soft" id="resetQuizBtn">ทำแบบทดสอบใหม่</button>
+        <span id="quizResultText" style="font-weight:700; color:var(--text-heading);"></span>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <h3 data-i18n="footer.title">326-321 ชุดวิชาจุลชีววิทยาทางอาหารและระบบความปลอดภัย</h3>
+        <p style="font-size:0.88rem; margin-bottom:0;" data-i18n="footer.program">หลักสูตรจุลชีววิทยา คณะวิทยาศาสตร์ มหาวิทยาลัยสงขลานครินทร์</p>
+      </div>
+      <div>
+        <h4 data-i18n="footer.pages">หน้าบทเรียน</h4>
+        <ul class="footer-links">
+          <li><a href="index.html" data-i18n="footer.link.home">หน้าหลัก &amp; ภาพรวมรายวิชา</a></li>
+          <li><a href="microbiology.html" data-i18n="footer.link.micro">จุลชีววิทยาและโรคอาหาร</a></li>
+          <li><a href="safety-systems.html" data-i18n="footer.link.safety">ระบบความปลอดภัย &amp; ควบคุมเชื้อ</a></li>
+          <li><a href="fermentation.html" data-i18n="footer.link.ferment">อาหารหมัก &amp; สารเชิงหน้าที่</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer.contact">ติดต่อประสานรายวิชา</h4>
+        <ul class="footer-links">
+          <li data-i18n="idx.card.coord.name">ผศ.ดร.สาวิตรี ดือราแม</li>
+          <li data-i18n="idx.card.coord.dept">สาขาวิทยาศาสตร์ชีวภาพ หลักสูตรจุลชีววิทยา คณะวิทยาศาสตร์ ม.อ.</li>
+          <li><span data-i18n="idx.card.coord.room">ห้อง PR527</span> · <a href="mailto:sawitree.d@psu.ac.th">sawitree.d@psu.ac.th</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>326-321 Food Microbiology and Safety System</span>
+      <span>Faculty of Science, Prince of Songkla University</span>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

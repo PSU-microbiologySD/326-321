@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="th" data-theme="light" data-template="bio-teal">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Module 2: ระบบความปลอดภัยอาหาร การควบคุมเชื้อ และสุขาภิบาล | 326-321 ม.อ.</title>
+  <script>
+    (function(){
+      var h=document.documentElement;
+      var t=localStorage.getItem('psu326_theme'); if(t) h.setAttribute('data-theme',t);
+      var p=localStorage.getItem('psu326_template'); if(p) h.setAttribute('data-template',p);
+      var l=localStorage.getItem('psu326_lang'); if(l) h.setAttribute('lang',l);
+      var f=localStorage.getItem('psu326_fontIdx');
+      var s=[14.5,16,18,20]; if(f!==null && s[f]) h.style.fontSize=s[f]+'px';
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Sans+Thai:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="utility-bar">
+      <div class="utility-inner">
+        <div class="utility-meta">
+          <span>🔬</span>
+          <span data-i18n="util.meta">คณะวิทยาศาสตร์ ม.สงขลานครินทร์ • หลักสูตรจุลชีววิทยา ชั้นปีที่ 3–4</span>
+        </div>
+        <div class="utility-controls">
+          <div class="ctrl-group">
+            <span class="ctrl-label" data-i18n="util.template">ธีมเว็บ:</span>
+            <select id="templateSelect" class="ctrl-select" aria-label="เลือก Template">
+              <option value="bio-teal" data-i18n="util.tpl.bioteal">Bio-Teal Lab</option>
+              <option value="gram-stain" data-i18n="util.tpl.gram">Gram Stain</option>
+              <option value="biosafety-pro" data-i18n="util.tpl.biosafety">Biosafety Pro</option>
+            </select>
+          </div>
+          <div class="ctrl-group">
+            <button type="button" id="themeToggle" class="ctrl-btn">☀️ <span>กลางวัน</span></button>
+          </div>
+          <div class="ctrl-group">
+            <button type="button" id="langThBtn" class="ctrl-btn active">TH</button>
+            <button type="button" id="langEnBtn" class="ctrl-btn">EN</button>
+          </div>
+          <div class="ctrl-group">
+            <button type="button" id="fontDecBtn" class="ctrl-btn">A-</button>
+            <button type="button" id="fontResetBtn" class="ctrl-btn">A (100%)</button>
+            <button type="button" id="fontIncBtn" class="ctrl-btn">A+</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <nav class="nav-container" aria-label="เมนูหลัก">
+      <a class="brand" href="index.html">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"></circle>
+            <circle cx="9.5" cy="10" r="1.5" fill="currentColor"></circle>
+            <circle cx="14.5" cy="13.5" r="2" fill="currentColor"></circle>
+            <path d="M13 7.5c1.5 0 2.5 1 2.5 2.5"></path>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title" data-i18n="brand.title">326-321 จุลชีววิทยาทางอาหารและระบบความปลอดภัย</span>
+          <span class="brand-sub" data-i18n="brand.sub">หลักสูตรจุลชีววิทยา คณะวิทยาศาสตร์ ม.อ.</span>
+        </span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="เปิดเมนู" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" data-i18n="nav.home">หน้าหลัก</a></li>
+        <li><a href="microbiology.html" data-i18n="nav.micro">จุลชีววิทยาและโรคอาหาร</a></li>
+        <li><a href="safety-systems.html" class="active" data-i18n="nav.safety">ระบบความปลอดภัย &amp; ควบคุมเชื้อ</a></li>
+        <li><a href="fermentation.html" data-i18n="nav.ferment">อาหารหมัก &amp; สารเชิงหน้าที่</a></li>
+        <li><a href="schedule-lab.html" data-i18n="nav.schedule">ตารางสอน ปฏิบัติการ &amp; Quiz</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero hero-compact">
+    <svg class="hero-microbe-art" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+      <circle cx="100" cy="100" r="88" stroke="currentColor" stroke-width="2" stroke-dasharray="6 4"/>
+      <path d="M100 35l50 25v40c0 35-22 55-50 65-28-10-50-30-50-65V60l50-25z" stroke="currentColor" stroke-width="2.5"/>
+      <circle cx="100" cy="95" r="14" stroke="currentColor" stroke-width="2"/>
+    </svg>
+    <div class="hero-inner">
+      <div class="pill-row">
+        <span class="hero-pill">Part 2 (Hrs 7–16)</span>
+        <span class="hero-pill">Part 6 (Hrs 35–42)</span>
+        <span class="hero-pill">Part 7 (Hrs 43–53)</span>
+        <span class="hero-pill">Labs 4–8, 15–17, 26–29</span>
+      </div>
+      <h1 data-i18n="saf.hero.h">ระบบความปลอดภัยอาหาร การควบคุมจุลินทรีย์ และสุขาภิบาล</h1>
+      <p class="hero-en">GHP / HACCP, Microbial Risk Assessment, Thermal Kinetics (D, Z, F₀) &amp; Industrial Sanitation</p>
+      <p class="hero-desc" data-i18n="saf.hero.desc">
+        เจาะลึกมาตรฐานความปลอดภัยอาหารตั้งแต่การวิเคราะห์อันตราย 3 ด้าน, GHP, ระบบ HACCP 7 หลักการ, การประเมินความเสี่ยงทางจุลชีววิทยา,
+        กลศาสตร์การทำลายเชื้อด้วยความร้อน (D, Z, F₀), Hurdle Technology ไปจนถึงการทำความสะอาด ฆ่าเชื้อ และบำบัดน้ำเสียในโรงงานอาหาร
+      </p>
+    </div>
+  </section>
+
+  <div class="quick-nav">
+    <div class="quick-nav-inner">
+      <span class="quick-nav-label">Jump to:</span>
+      <a href="#part2" class="chip-link" data-i18n="saf.q1">Part 2: Hazards, GHP &amp; Risk Assessment</a>
+      <a href="#haccp-stepper" class="chip-link" data-i18n="saf.q2">Interactive: HACCP 7 หลักการ</a>
+      <a href="#part6" class="chip-link" data-i18n="saf.q3">Part 6: การควบคุมเชื้อ &amp; TDT Calculator</a>
+      <a href="#part7" class="chip-link" data-i18n="saf.q4">Part 7: สุขาภิบาล &amp; น้ำเสีย</a>
+      <a href="#case-studies" class="chip-link" data-i18n="saf.q5">กรณีศึกษา 10 อุตสาหกรรม (Lab 26–29)</a>
+    </div>
+  </div>
+
+  <main class="container">
+
+    <!-- PART 2 -->
+    <section class="section" id="part2">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">Part 2 • Lecture Hrs 7–16 (ผศ.ดร.สาวิตรี / รศ.ดร.พิมลศรี)</span>
+          <h2 data-i18n="saf.p2.h">ระบบความปลอดภัยของอาหาร: Hazards, GHP, HACCP &amp; Risk Assessment</h2>
+        </div>
+        <span class="badge badge-navy">Midterm + Case Study 14%</span>
+      </div>
+
+      <div class="grid-3" style="margin-bottom:1.5rem;">
+        <div class="card card-accent-rose">
+          <h3>1. อันตรายในอาหาร (3 Hazards)</h3>
+          <ul style="font-size:0.89rem; color:var(--text-muted); margin-bottom:0;">
+            <li><strong>Biological (ชีวภาพ):</strong> แบคทีเรียก่อโรค (<em>Salmonella</em>, <em>L. monocytogenes</em>, <em>C. botulinum</em>), ไวรัส (Norovirus, Hepatitis A), ปรสิต และสารพิษจากรา (Aflatoxin, Ochratoxin)</li>
+            <li><strong>Chemical (เคมี):</strong> สารตกค้างยาฆ่าแมลง/ยาปฏิชีวนะ, สารทำความสะอาด, โลหะหนัก, สารก่อภูมิแพ้ (Allergens), Histamine</li>
+            <li><strong>Physical (กายภาพ):</strong> เศษแก้ว โลหะ พลาสติกแข็ง กระดูก ก้อนหิน เส้นผม</li>
+          </ul>
+        </div>
+
+        <div class="card card-accent-teal">
+          <h3>2. GHP (Good Hygiene Practices)</h3>
+          <p style="font-size:0.88rem; color:var(--text-muted);">
+            โปรแกรมพื้นฐานที่จำเป็น (Prerequisite Programs: PRPs) ก่อนวางระบบ HACCP ครอบคลุมตาม Codex CXC 1-1969:
+          </p>
+          <ul style="font-size:0.86rem; color:var(--text-muted); margin-bottom:0;">
+            <li>โครงสร้างอาคารและผังการผลิต (ป้องกัน Cross-contamination)</li>
+            <li>การควบคุมการปฏิบัติงาน (เวลา-อุณหภูมิ, วัตถุดิบ, น้ำ, บรรจุภัณฑ์)</li>
+            <li>การบำรุงรักษา การทำความสะอาด และการควบคุมสัตว์พาหะ</li>
+            <li>สุขลักษณะส่วนบุคคล และการฝึกอบรมพนักงาน</li>
+          </ul>
+        </div>
+
+        <div class="card card-accent-indigo">
+          <h3>3. Risk Assessment &amp; Shelf-Life</h3>
+          <ul style="font-size:0.88rem; color:var(--text-muted); margin-bottom:0;">
+            <li><strong>Microbiological Risk Assessment (MRA — ชม. 14):</strong> ประกอบด้วย 4 ขั้นตอน: (1) Hazard Identification, (2) Hazard Characterization (Dose-response), (3) Exposure Assessment, (4) Risk Characterization</li>
+            <li><strong>Shelf-Life Evaluation (ชม. 15):</strong> ประเมินอายุการเก็บรักษาทั้งแบบสภาวะจริง (Real-time) และแบบเร่ง (ASLT) โดยติดตาม Total Plate Count, Indicator organisms, ค่าทางเคมี (TVB-N, PV) และประสาทสัมผัส</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Interactive HACCP 7 Principles Stepper -->
+      <div class="lab-panel" id="haccp-stepper">
+        <div style="margin-bottom:1rem;">
+          <span class="section-tag">Interactive HACCP Explorer • Codex 12 Steps (5 Preliminary + 7 Principles)</span>
+          <h3 data-i18n="saf.haccp.h">หลักการ HACCP ทั้ง 7 ประการ (เชื่อมโยง Lab 6–8)</h3>
+          <p style="font-size:0.88rem; color:var(--text-muted); margin-bottom:0.75rem;">
+            <em>5 Preliminary Steps:</em> (1) Assemble HACCP team &rarr; (2) Describe product &rarr; (3) Identify intended use &rarr; (4) Construct flow diagram &rarr; (5) On-site confirmation of flow diagram
+          </p>
+        </div>
+
+        <div class="stepper-nav" id="haccpNav">
+          <button class="step-btn active" data-step="1">Principle 1<br><small>Hazard Analysis</small></button>
+          <button class="step-btn" data-step="2">Principle 2<br><small>Determine CCP</small></button>
+          <button class="step-btn" data-step="3">Principle 3<br><small>Critical Limits</small></button>
+          <button class="step-btn" data-step="4">Principle 4<br><small>Monitoring</small></button>
+          <button class="step-btn" data-step="5">Principle 5<br><small>Corrective Act.</small></button>
+          <button class="step-btn" data-step="6">Principle 6<br><small>Verification</small></button>
+          <button class="step-btn" data-step="7">Principle 7<br><small>Documentation</small></button>
+        </div>
+
+        <div class="callout callout-navy" id="haccpDetailBox" style="margin-bottom:0;"></div>
+      </div>
+    </section>
+
+    <!-- PART 6 -->
+    <section class="section" id="part6">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">Part 6 • Lecture Hrs 35–42 (ผศ.ดร.สาวิตรี)</span>
+          <h2 data-i18n="saf.p6.h">การควบคุมจุลินทรีย์ในอาหาร (Control of Microorganisms)</h2>
+        </div>
+        <span class="badge badge-amber">Labs 15 &amp; 17 (TDT &amp; Z-value)</span>
+      </div>
+
+      <!-- Interactive Thermal Death Time (D, Z, F0) Calculator -->
+      <div class="lab-panel" style="margin-bottom:1.5rem;">
+        <div style="margin-bottom:1rem;">
+          <span class="section-tag">Interactive Thermal Kinetics • Lab 17</span>
+          <h3 data-i18n="saf.tdt.h">เครื่องคำนวณค่า D-value, Z-value และระดับการฆ่าเชื้อด้วยความร้อน (F-value)</h3>
+          <p style="font-size:0.88rem; color:var(--text-muted); margin-bottom:0;">
+            Equation: <span class="mono">D<sub>T</sub> = D<sub>ref</sub> &times; 10<sup>(T<sub>ref</sub> - T) / Z</sup></span> &amp;
+            <span class="mono">t = D<sub>T</sub> &times; log<sub>10</sub>(N<sub>0</sub> / N)</span>
+          </p>
+        </div>
+
+        <div class="grid-4" style="margin-bottom:1rem;">
+          <div>
+            <label for="calcDref" style="display:block; font-size:0.84rem; font-weight:600; margin-bottom:0.25rem;">D<sub>121.1°C</sub> (min)</label>
+            <input type="number" id="calcDref" class="input-control" value="0.21" step="0.01" min="0.01" style="width:100%;">
+            <small style="color:var(--text-light);"><em>C. botulinum</em> spores ~ 0.21 min</small>
+          </div>
+          <div>
+            <label for="calcZ" style="display:block; font-size:0.84rem; font-weight:600; margin-bottom:0.25rem;">Z-value (°C)</label>
+            <input type="number" id="calcZ" class="input-control" value="10" step="0.5" min="1" style="width:100%;">
+            <small style="color:var(--text-light);">Typical bacterial spores ~ 10 °C</small>
+          </div>
+          <div>
+            <label for="calcTemp" style="display:block; font-size:0.84rem; font-weight:600; margin-bottom:0.25rem;">Process Temp T (°C)</label>
+            <input type="number" id="calcTemp" class="input-control" value="121.1" step="0.5" min="50" max="150" style="width:100%;">
+            <small style="color:var(--text-light);">Retort 121.1°C / UHT 135–140°C</small>
+          </div>
+          <div>
+            <label for="calcLogRed" style="display:block; font-size:0.84rem; font-weight:600; margin-bottom:0.25rem;">Log Reduction (nD)</label>
+            <input type="number" id="calcLogRed" class="input-control" value="12" step="1" min="1" max="20" style="width:100%;">
+            <small style="color:var(--text-light);">Low-acid canned food = 12D</small>
+          </div>
+        </div>
+
+        <div class="callout" id="tdtResult" style="margin-bottom:0;"></div>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <h4>ความเย็นและรังสี (Low Temp &amp; Irradiation)</h4>
+          <ul style="font-size:0.88rem; color:var(--text-muted); margin-bottom:0;">
+            <li><strong>Chilling (0–4°C) / Freezing (-18°C):</strong> ชะลอ/หยุดการแบ่งตัว แต่<em>ไม่ฆ่าเชื้อทั้งหมด</em> ต้องระวัง Psychrotrophs (<em>L. monocytogenes</em>)</li>
+            <li><strong>Irradiation (รังสีแกมมา/E-beam):</strong> ทำลาย DNA โดยตรง (Direct hit) และเกิดอนุมูลอิสระจากน้ำ:
+              <br>• <em>Radurization</em> (1–5 kGy): ยืดอายุ ลดเชื้อเสื่อมเสีย
+              <br>• <em>Radicidation</em> (2–8 kGy): กำจัดเชื้อก่อโรคที่ไม่สร้างสปอร์
+              <br>• <em>Radappertization</em> (25–45 kGy): ฆ่าเชื้อระดับ Commercial sterility
+            </li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h4>การทำแห้งและสารกันเสีย (Drying &amp; Preservatives)</h4>
+          <ul style="font-size:0.88rem; color:var(--text-muted); margin-bottom:0;">
+            <li><strong>Drying:</strong> ลด a<sub>w</sub> ให้ต่ำกว่า 0.60 เพื่อหยุดยั้งจุลินทรีย์ทุกชนิด รวมถึงราทนแห้ง</li>
+            <li><strong>Preservatives &amp; Spices (Lab 15):</strong>
+              <br>• <em>Benzoic / Sorbic acid:</em> มีประสิทธิภาพสูงที่ pH ต่ำ (Undissociated form)
+              <br>• <em>Nitrite:</em> ยับยั้งการงอกสปอร์ <em>C. botulinum</em> ในเนื้อหมัก
+              <br>• <em>เครื่องเทศ:</em> สารฟีนอลิก เช่น Eugenol, Cinnamaldehyde, Allicin
+            </li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h4>Hurdle Concept (เทคโนโลยีผสมผสาน — ชม. 41)</h4>
+          <p style="font-size:0.88rem; color:var(--text-muted);">
+            หลักการของ Leistner: การใช้ปัจจัยยับยั้งหลายอย่างระดับปานกลางร่วมกัน (เช่น ความร้อนอ่อน + pH 4.5 + ลด a<sub>w</sub> + แช่เย็น + สารกันเสีย/MAP)
+            ทำให้จุลินทรีย์สูญเสียพลังงานในการรักษาสมดุลภายในเซลล์ (Homeostasis exhaustion) จึงควบคุมเชื้อได้โดยไม่ทำลายคุณภาพอาหาร
+          </p>
+          <span class="badge badge-emerald">CLO 4.2: Multi-target preservation</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PART 7 -->
+    <section class="section" id="part7">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">Part 7 • Lecture Hrs 43–53 (ผศ.ดร.สาวิตรี / รศ.ดร.อรมาศ)</span>
+          <h2 data-i18n="saf.p7.h">สุขาภิบาลโรงงานอาหารและการบำบัดน้ำเสีย (Sanitation &amp; Wastewater)</h2>
+        </div>
+        <span class="badge badge-teal">Lab 16 (Rong Chang Survey)</span>
+      </div>
+
+      <div class="grid-2" style="margin-bottom:1.25rem;">
+        <div class="card card-accent-teal">
+          <h3>Biofilm, น้ำใช้ และขั้นตอนการทำความสะอาด-ฆ่าเชื้อ</h3>
+          <ul style="font-size:0.9rem; color:var(--text-muted); margin-bottom:0;">
+            <li><strong>Relationship of Microbes to Sanitation:</strong> เชื้อเช่น <em>L. monocytogenes</em> และ <em>Pseudomonas</em> สร้าง <strong>Biofilm</strong> (EPS matrix) ยึดเกาะผิวสเตนเลส/ท่อ ทำให้ทนต่อ Sanitizer ได้สูงขึ้น 10–1,000 เท่า</li>
+            <li><strong>Cleaning Compounds (สารทำความสะอาด):</strong> ใช้ขจัดคราบดิน/อาหาร (Soil) ก่อนฆ่าเชื้อเสมอ — <em>Alkaline</em> (ขจัดไขมัน/โปรตีน), <em>Acid</em> (ขจัดคราบหินปูน/Milkstone)</li>
+            <li><strong>Sanitizers (สารฆ่าเชื้อ):</strong> Chlorine (NaOCl), Quaternary Ammonium Compounds (QACs — เหมาะคุม <em>Listeria</em> บนพื้นผิว), Iodophors, Peracetic Acid (PAA), น้ำร้อน (&ge; 80°C)</li>
+            <li><strong>Equipment &amp; Pest Control:</strong> ระบบ CIP (Clean-In-Place) อาศัย TACT (Time, Action, Concentration, Temperature) และการควบคุมสัตว์พาหะแบบ IPM</li>
+          </ul>
+        </div>
+
+        <div class="card card-accent-navy">
+          <h3>ระบบบำบัดน้ำเสียโรงงานอาหาร (Hrs 51–52 • รศ.ดร.อรมาศ)</h3>
+          <p style="font-size:0.89rem; color:var(--text-muted);">
+            น้ำเสียจากโรงงานอาหารมีค่าสารอินทรีย์ (<strong>BOD</strong>, <strong>COD</strong>), ของแข็งแขวนลอย (TSS) และไขมัน-น้ำมัน (FOG) สูง จึงต้องบำบัดเป็นลำดับขั้น:
+          </p>
+          <ul style="font-size:0.89rem; color:var(--text-muted); margin-bottom:0;">
+            <li><strong>Preliminary &amp; Primary:</strong> ตะแกรงดักขยะ (Screening), บ่อดักไขมัน (Grease trap/DAF), บ่อปรับสมดุล (Equalization tank)</li>
+            <li><strong>Secondary (Biological Treatment):</strong>
+              <br>• <em>Anaerobic</em> (เช่น UASB): เหมาะกับน้ำเสีย BOD สูงมาก ลด BOD ได้และเกิดก๊าซชีวภาพ (CH<sub>4</sub>)
+              <br>• <em>Aerobic</em> (เช่น Activated Sludge, Aerated Lagoon, Oxidation Pond): ใช้จุลินทรีย์ใช้ออกซิเจนกำจัด BOD ที่เหลือให้ได้มาตรฐานน้ำทิ้ง
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10 CASE STUDIES -->
+    <section class="section" id="case-studies">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">Active Learning Case Studies (14%) • Labs 26–29</span>
+          <h2 data-i18n="saf.case.h">กรณีศึกษาระบบ GHP &amp; HACCP ใน 10 อุตสาหกรรมอาหาร</h2>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Lab</th>
+              <th>ประเภทอุตสาหกรรมอาหาร</th>
+              <th>อันตรายทางชีวภาพหลัก (Key Biological Hazards)</th>
+              <th>ตัวอย่าง CCP / มาตรการควบคุมวิกฤต</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Lab 26</td>
+              <td><strong>1) ผลิตภัณฑ์จากสัตว์ปีก (Poultry)</strong></td>
+              <td><em>Salmonella</em> spp., <em>Campylobacter jejuni</em></td>
+              <td>Chilling/ควบคุมอุณหภูมิซาก (&le; 4°C), ความเข้มข้นคลอรีนในบ่อ Chiller, การปรุงสุก</td>
+            </tr>
+            <tr>
+              <td>Lab 26</td>
+              <td><strong>2) อาหารทะเลแช่แข็ง (Frozen Seafood)</strong></td>
+              <td><em>Vibrio parahaemolyticus</em>, <em>V. cholerae</em>, Histamine (Scombroid fish)</td>
+              <td>ควบคุมอุณหภูมิรับวัตถุดิบ &amp; Histamine test, การแช่เยือกแข็งรวดเร็ว (IQF), Metal detector</td>
+            </tr>
+            <tr>
+              <td>Lab 26</td>
+              <td><strong>3) นมพาสเจอร์ไรส์ (Dairy - Pasteurized)</strong></td>
+              <td><em>Coxiella burnetii</em>, <em>L. monocytogenes</em>, <em>Mycobacterium</em>, <em>S. aureus</em></td>
+              <td>HTST Pasteurization (72°C นาน 15 วินาที), Cold chain (&le; 4°C)</td>
+            </tr>
+            <tr>
+              <td>Lab 27</td>
+              <td><strong>4) นมยูเอชที (Dairy - UHT)</strong></td>
+              <td>สปอร์แบคทีเรียทนร้อน (<em>Geobacillus</em>, <em>Bacillus</em>) และการปนเปื้อนซ้ำ</td>
+              <td>UHT Sterilization (135–140°C นาน 2–5 วินาที), Aseptic packaging &amp; Seal integrity</td>
+            </tr>
+            <tr>
+              <td>Lab 27</td>
+              <td><strong>5) อาหารกระป๋องกรดต่ำ (Low Acid, pH &gt; 4.6)</strong></td>
+              <td>สปอร์ <em>Clostridium botulinum</em> (สร้าง Botulinum neurotoxin)</td>
+              <td>Thermal Processing (Retort 121.1°C, F<sub>0</sub> &ge; 3 นาที / 12D), Double seam inspection</td>
+            </tr>
+            <tr>
+              <td>Lab 27</td>
+              <td><strong>6) อาหารกระป๋องกรดสูง (High Acid, pH &lt; 4.6)</strong></td>
+              <td><em>Alicyclobacillus acidoterrestris</em>, <em>Bacillus coagulans</em>, ยีสต์และรา</td>
+              <td>ควบคุม pH &le; 4.6 (Acidification), Hot-fill / Pasteurization (85–95°C), Seal integrity</td>
+            </tr>
+            <tr>
+              <td>Lab 28</td>
+              <td><strong>7) อาหารพร้อมบริโภค (Ready-to-Eat)</strong></td>
+              <td><em>L. monocytogenes</em>, <em>S. aureus</em>, <em>B. cereus</em>, <em>Salmonella</em></td>
+              <td>การให้ความร้อนปรุงสุก, Rapid chilling, การแยกโซนดิบ-สุก (High-care area)</td>
+            </tr>
+            <tr>
+              <td>Lab 28</td>
+              <td><strong>8) อาหารความชื้นต่ำ (Low-moisture, low a<sub>w</sub>)</strong></td>
+              <td><em>Salmonella</em> (ทนความร้อนสูงขึ้นมากเมื่อ a<sub>w</sub> ต่ำ!), Aflatoxin</td>
+              <td>ควบคุมความชื้นวัตถุดิบ (Mycotoxin screening), Roasting/Thermal kill step, ป้องกันความชื้นหลังอบ</td>
+            </tr>
+            <tr>
+              <td>Lab 29</td>
+              <td><strong>9) น้ำผักและผลไม้ (Fruit &amp; Veg Juice)</strong></td>
+              <td><em>E. coli</em> O157:H7, <em>Cryptosporidium</em>, Patulin (ในน้ำแอปเปิล), <em>Alicyclobacillus</em></td>
+              <td>การคัดแยก/ล้างลดเชื้อ, Pasteurization (5-log pathogen reduction), ควบคุม pH</td>
+            </tr>
+            <tr>
+              <td>Lab 29</td>
+              <td><strong>10) นมถั่วเหลือง (Soy Milk)</strong></td>
+              <td><em>Bacillus cereus</em> (สปอร์รอดความร้อนต้มปกติ), <em>S. aureus</em></td>
+              <td>UHT / Sterilization หรือ Pasteurization + Cold chain (&le; 4°C), Seal integrity</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <h3 data-i18n="footer.title">326-321 ชุดวิชาจุลชีววิทยาทางอาหารและระบบความปลอดภัย</h3>
+        <p style="font-size:0.88rem; margin-bottom:0;" data-i18n="footer.program">หลักสูตรจุลชีววิทยา คณะวิทยาศาสตร์ มหาวิทยาลัยสงขลานครินทร์</p>
+      </div>
+      <div>
+        <h4 data-i18n="footer.pages">หน้าบทเรียน</h4>
+        <ul class="footer-links">
+          <li><a href="microbiology.html" data-i18n="footer.link.micro">จุลชีววิทยาและโรคอาหาร</a></li>
+          <li><a href="fermentation.html" data-i18n="footer.link.ferment">อาหารหมัก &amp; สารเชิงหน้าที่</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer.tools">การเรียนและปฏิบัติการ</h4>
+        <ul class="footer-links">
+          <li><a href="schedule-lab.html" data-i18n="footer.link.lab">ตารางสอน 60 ชม. &amp; 29 ปฏิบัติการ</a></li>
+          <li><a href="schedule-lab.html#quiz-section" data-i18n="footer.link.quiz">แบบทดสอบทบทวนบทเรียน</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>326-321 Food Microbiology and Safety System</span>
+      <span>Faculty of Science, Prince of Songkla University</span>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

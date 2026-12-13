@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="th" data-theme="light" data-template="bio-teal">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>326-321 ชุดวิชาจุลชีววิทยาทางอาหารและระบบความปลอดภัย | ม.สงขลานครินทร์</title>
+  <script>
+    (function(){
+      var h=document.documentElement;
+      var t=localStorage.getItem('psu326_theme'); if(t) h.setAttribute('data-theme',t);
+      var p=localStorage.getItem('psu326_template'); if(p) h.setAttribute('data-template',p);
+      var l=localStorage.getItem('psu326_lang'); if(l) h.setAttribute('lang',l);
+      var f=localStorage.getItem('psu326_fontIdx');
+      var s=[14.5,16,18,20]; if(f!==null && s[f]) h.style.fontSize=s[f]+'px';
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Sans+Thai:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="utility-bar">
+      <div class="utility-inner">
+        <div class="utility-meta">
+          <span>🔬</span>
+          <span data-i18n="util.meta">คณะวิทยาศาสตร์ ม.สงขลานครินทร์ • หลักสูตรจุลชีววิทยา ชั้นปีที่ 3–4</span>
+        </div>
+        <div class="utility-controls">
+          <div class="ctrl-group" title="เลือก Template เว็บไซต์">
+            <span class="ctrl-label" data-i18n="util.template">ธีมเว็บ:</span>
+            <select id="templateSelect" class="ctrl-select" aria-label="เลือก Template">
+              <option value="bio-teal" data-i18n="util.tpl.bioteal">Bio-Teal Lab</option>
+              <option value="gram-stain" data-i18n="util.tpl.gram">Gram Stain</option>
+              <option value="biosafety-pro" data-i18n="util.tpl.biosafety">Biosafety Pro</option>
+            </select>
+          </div>
+          <div class="ctrl-group">
+            <button type="button" id="themeToggle" class="ctrl-btn" aria-label="สลับโหมดกลางวัน/กลางคืน">☀️ <span>กลางวัน</span></button>
+          </div>
+          <div class="ctrl-group" role="group" aria-label="เปลี่ยนภาษา">
+            <button type="button" id="langThBtn" class="ctrl-btn active">TH</button>
+            <button type="button" id="langEnBtn" class="ctrl-btn">EN</button>
+          </div>
+          <div class="ctrl-group" role="group" aria-label="ปรับขนาดตัวอักษร">
+            <button type="button" id="fontDecBtn" class="ctrl-btn" title="ลดขนาดตัวอักษร">A-</button>
+            <button type="button" id="fontResetBtn" class="ctrl-btn" title="รีเซ็ตขนาดตัวอักษร">A (100%)</button>
+            <button type="button" id="fontIncBtn" class="ctrl-btn" title="เพิ่มขนาดตัวอักษร">A+</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <nav class="nav-container" aria-label="เมนูหลัก">
+      <a class="brand" href="index.html">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"></circle>
+            <circle cx="9.5" cy="10" r="1.5" fill="currentColor"></circle>
+            <circle cx="14.5" cy="13.5" r="2" fill="currentColor"></circle>
+            <path d="M13 7.5c1.5 0 2.5 1 2.5 2.5"></path>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title" data-i18n="brand.title">326-321 จุลชีววิทยาทางอาหารและระบบความปลอดภัย</span>
+          <span class="brand-sub" data-i18n="brand.sub">หลักสูตรจุลชีววิทยา คณะวิทยาศาสตร์ ม.อ.</span>
+        </span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="เปิดเมนู" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active" data-i18n="nav.home">หน้าหลัก</a></li>
+        <li><a href="microbiology.html" data-i18n="nav.micro">จุลชีววิทยาและโรคอาหาร</a></li>
+        <li><a href="safety-systems.html" data-i18n="nav.safety">ระบบความปลอดภัย &amp; ควบคุมเชื้อ</a></li>
+        <li><a href="fermentation.html" data-i18n="nav.ferment">อาหารหมัก &amp; สารเชิงหน้าที่</a></li>
+        <li><a href="schedule-lab.html" data-i18n="nav.schedule">ตารางสอน ปฏิบัติการ &amp; Quiz</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <svg class="hero-microbe-art" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+      <circle cx="100" cy="100" r="88" stroke="currentColor" stroke-width="2" stroke-dasharray="6 4"/>
+      <circle cx="100" cy="100" r="68" stroke="currentColor" stroke-width="1.5"/>
+      <ellipse cx="72" cy="80" rx="18" ry="8" transform="rotate(-25 72 80)" stroke="currentColor" stroke-width="2.5"/>
+      <ellipse cx="128" cy="118" rx="16" ry="7" transform="rotate(30 128 118)" stroke="currentColor" stroke-width="2.5"/>
+      <circle cx="118" cy="68" r="7" stroke="currentColor" stroke-width="2.5"/>
+      <circle cx="128" cy="76" r="5" stroke="currentColor" stroke-width="2"/>
+      <circle cx="76" cy="126" r="9" stroke="currentColor" stroke-width="2.5"/>
+      <path d="M55 95c-8 4-12 10-8 16M145 102c8-5 14-2 16 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </svg>
+    <div class="hero-inner">
+      <div class="pill-row">
+        <span class="hero-pill" data-i18n="idx.pill.code">รหัสวิชา 326-321</span>
+        <span class="hero-pill" data-i18n="idx.pill.cred">6 หน่วยกิต 6(4-6-8)</span>
+        <span class="hero-pill" data-i18n="idx.pill.sem">ภาคการศึกษาที่ 2/2569</span>
+        <span class="hero-pill" data-i18n="idx.pill.aud">หลักสูตรจุลชีววิทยา ชั้นปีที่ 3–4</span>
+      </div>
+      <h1 data-i18n="idx.hero.title">ชุดวิชาจุลชีววิทยาทางอาหารและระบบความปลอดภัย</h1>
+      <p class="hero-en" data-i18n="idx.hero.en">Module: Food Microbiology and Safety System — คณะวิทยาศาสตร์ มหาวิทยาลัยสงขลานครินทร์</p>
+      <p class="hero-desc" data-i18n="idx.hero.desc">
+        แพลตฟอร์มบทเรียนออนไลน์สำหรับนักศึกษาหลักสูตรจุลชีววิทยา ครอบคลุมตั้งแต่ปัจจัยควบคุมจุลินทรีย์ การเน่าเสียและโรคติดต่อทางอาหาร
+        การตรวจวิเคราะห์วิธีมาตรฐานและวิธีรวดเร็ว (Rapid Methods) การใช้ประโยชน์จากอาหารหมัก เอนไซม์ พรีไบโอติกส์-โพรไบโอติกส์
+        ไปจนถึงระบบสุขาภิบาลโรงงาน การบำบัดน้ำเสีย มาตรฐาน GHP/GMP, HACCP และการประเมินความเสี่ยงทางจุลชีววิทยา
+      </p>
+      <div class="hero-actions">
+        <a href="microbiology.html" class="btn btn-primary" data-i18n="idx.btn.start">เริ่มบทเรียน: จุลชีววิทยาทางอาหาร →</a>
+        <a href="safety-systems.html" class="btn btn-outline-light" data-i18n="idx.btn.safety">ระบบ GHP / HACCP &amp; TDT Simulator</a>
+        <a href="schedule-lab.html" class="btn btn-outline-light" data-i18n="idx.btn.sched">ตารางเรียน 60 ชม. &amp; 29 ปฏิบัติการ</a>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+
+    <!-- Course Metadata -->
+    <section class="section" id="course-info">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">Course Overview</span>
+          <h2 data-i18n="idx.info.title">ข้อมูลรายวิชาและตารางเวลาเรียน</h2>
+        </div>
+        <span class="badge badge-navy" data-i18n="idx.info.updated">ปรับปรุงล่าสุด: 24 ตุลาคม 2569</span>
+      </div>
+
+      <div class="grid-4">
+        <div class="card card-accent-teal">
+          <div class="stat-label" data-i18n="idx.card.coord.lbl">อาจารย์ผู้ประสานรายวิชา</div>
+          <h3 style="margin-top:0.3rem; font-size:1.06rem;" data-i18n="idx.card.coord.name">ผศ.ดร.สาวิตรี ดือราแม</h3>
+          <p style="font-size:0.84rem; color:var(--text-muted); margin-bottom:0.35rem;" data-i18n="idx.card.coord.dept">
+            สาขาวิทยาศาสตร์ชีวภาพ หลักสูตรจุลชีววิทยา<br>คณะวิทยาศาสตร์ มหาวิทยาลัยสงขลานครินทร์
+          </p>
+          <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:0.4rem;">
+            <span data-i18n="idx.card.coord.room">ห้อง PR527</span> · Email: <a href="mailto:sawitree.d@psu.ac.th">sawitree.d@psu.ac.th</a>
+          </p>
+          <p style="font-size:0.8rem; color:var(--text-light); margin-bottom:0;" data-i18n="idx.card.coord.team">
+            คณาจารย์ผู้ร่วมสอน: ผศ.ดร.วิลานี, รศ.ดร.พิมลศรี, รศ.ดร.อรมาศ, รศ.ดร.ณัฐวรรณ
+          </p>
+        </div>
+
+        <div class="card card-accent-navy">
+          <div class="stat-label" data-i18n="idx.card.cred.lbl">หน่วยกิตและวิชาบังคับก่อน</div>
+          <div class="stat-value">6(4-6-8)</div>
+          <p style="font-size:0.86rem; color:var(--text-muted); margin-bottom:0;" data-i18n="idx.card.cred.det">
+            <strong>วิชาบังคับก่อน:</strong> 326-202 และ 327-202<br>
+            <strong>วิชาเรียนควบกัน:</strong> ไม่มี (-)
+          </p>
+        </div>
+
+        <div class="card card-accent-emerald">
+          <div class="stat-label" data-i18n="idx.card.lec.lbl">ภาคบรรยาย (60 ชั่วโมง)</div>
+          <h3 style="margin-top:0.3rem; font-size:1.04rem;" data-i18n="idx.card.lec.room">ห้อง วท. 604</h3>
+          <ul style="font-size:0.85rem; color:var(--text-muted); margin-bottom:0;">
+            <li data-i18n="idx.card.lec.t1">อังคาร 10.00–11.50 น.</li>
+            <li data-i18n="idx.card.lec.t2">พฤหัสบดี 11.00–11.50 น.</li>
+            <li data-i18n="idx.card.lec.t3">ศุกร์ 11.00–11.50 น.</li>
+          </ul>
+        </div>
+
+        <div class="card card-accent-amber">
+          <div class="stat-label" data-i18n="idx.card.lab.lbl">ภาคปฏิบัติการ (28 ครั้ง / 29 Lab)</div>
+          <h3 style="margin-top:0.3rem; font-size:1.04rem;" data-i18n="idx.card.lab.room">ห้อง วท. 604 &amp; วท. 621</h3>
+          <ul style="font-size:0.85rem; color:var(--text-muted); margin-bottom:0;">
+            <li data-i18n="idx.card.lab.t1">Talk Lab (อ., พ.): 13.00–13.50 น. (วท. 604)</li>
+            <li data-i18n="idx.card.lab.t2">Lab (อ., พ.): 13.50–16.50 น. (วท. 621)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Course Description & Objectives -->
+    <section class="section">
+      <div class="grid-2">
+        <div class="card">
+          <span class="section-tag">Course Description</span>
+          <h3 data-i18n="idx.desc.h">คำอธิบายรายวิชา</h3>
+          <p style="font-size:0.93rem; color:var(--text-muted);" data-i18n="idx.desc.p">
+            จุลินทรีย์ในอาหาร การเน่าเสียของอาหาร หลักการถนอมอาหาร อาหารที่เป็นพิษเนื่องจากจุลินทรีย์ สุขาภิบาลอาหาร
+            และวิธีการตรวจหาจุลินทรีย์ในอาหาร รวมทั้งมาตรฐานอาหารทางจุลชีววิทยา อาหารหมักจากจุลินทรีย์ การใช้สารประกอบเชิงหน้าที่ในอาหาร
+            การจัดการระบบบำบัดน้ำเสียในโรงงานอาหาร หลักเกณฑ์ที่ดีในการผลิตอาหาร การวิเคราะห์อันตรายและจุดวิกฤตที่ต้องควบคุม
+            ระบบการจัดการความปลอดภัยของอาหาร และการประเมินความเสี่ยง
+          </p>
+        </div>
+
+        <div class="card">
+          <span class="section-tag">Course Objectives</span>
+          <h3 data-i18n="idx.obj.h">วัตถุประสงค์รายวิชา</h3>
+          <p style="font-size:0.92rem; color:var(--text-muted);" data-i18n="idx.obj.p">
+            เพื่อให้นักศึกษามีความรู้ด้านจุลินทรีย์ที่มีความสำคัญด้านอาหาร การเน่าเสีย การควบคุมจุลินทรีย์และเทคโนโลยีการเก็บรักษา
+            จุลินทรีย์ก่อโรคที่ปนเปื้อน การเก็บตัวอย่าง วิธีการตรวจวิเคราะห์แบบมาตรฐานและแบบเร็ว กล้าเชื้อดั้งเดิม กล้าเชื้อบริสุทธิ์และเชื้อผสมในการหมักอาหารระดับห้องปฏิบัติการและอุตสาหกรรม
+            การประยุกต์ใช้พรีไบโอติกส์ โพรไบโอติกส์ และเอนไซม์จากจุลินทรีย์ หลักสุขาภิบาลอาหาร การทำความสะอาดและฆ่าเชื้อ การบำบัดน้ำเสีย
+            GHP, HACCP, ระบบการจัดการความปลอดภัยของอาหาร และการประเมินความเสี่ยง
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Learning Modules Navigation -->
+    <section class="section" id="modules">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">Curriculum Map</span>
+          <h2 data-i18n="idx.mod.h">โครงสร้างบทเรียน 8 Parts (แยกตามหน้าเรียนรู้)</h2>
+        </div>
+        <span class="badge badge-teal" data-i18n="idx.mod.badge">คลิกเพื่อเข้าสู่แต่ละโมดูล</span>
+      </div>
+
+      <div class="grid-2">
+        <a href="microbiology.html" class="card card-interactive card-accent-teal" style="color:inherit;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.5rem;">
+            <span class="badge badge-teal">Module 1 • Parts 1, 3, 4</span>
+            <span class="mono" style="font-size:0.8rem; color:var(--text-light);">Hrs 1–6, 17–29</span>
+          </div>
+          <h3 data-i18n="idx.mod1.h">1. จุลชีววิทยาทางอาหาร การเน่าเสีย และโรคติดต่อทางอาหาร</h3>
+          <p style="font-size:0.9rem; color:var(--text-muted);" data-i18n="idx.mod1.p">
+            แหล่งปนเปื้อนและปัจจัยควบคุมการเจริญ (pH, a<sub>w</sub>, E<sub>h</sub>, อุณหภูมิ) การเสื่อมเสียของอาหารแต่ละกลุ่ม
+            เชื้อก่อโรคทางอาหาร (Infection vs. Intoxication) การสุ่มตัวอย่าง วิธีมาตรฐาน และ Rapid Methods (IMS)
+          </p>
+          <span style="font-weight:700; font-size:0.88rem; color:var(--accent-main);" data-i18n="idx.mod1.cta">เข้าสู่บทเรียน &amp; Microbe Explorer →</span>
+        </a>
+
+        <a href="safety-systems.html" class="card card-interactive card-accent-navy" style="color:inherit;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.5rem;">
+            <span class="badge badge-navy">Module 2 • Parts 2, 6, 7</span>
+            <span class="mono" style="font-size:0.8rem; color:var(--text-light);">Hrs 7–16, 35–53</span>
+          </div>
+          <h3 data-i18n="idx.mod2.h">2. ระบบความปลอดภัยอาหาร การควบคุมเชื้อ และสุขาภิบาล</h3>
+          <p style="font-size:0.9rem; color:var(--text-muted);" data-i18n="idx.mod2.p">
+            อันตราย 3 ด้าน, GHP/GMP, HACCP 7 หลักการ, Risk Assessment, Shelf-life, การควบคุมเชื้อด้วยความร้อน (D, Z, F₀),
+            Hurdle Concept, Cleaning/Sanitizers, Pest Control และระบบบำบัดน้ำเสียโรงงานอาหาร
+          </p>
+          <span style="font-weight:700; font-size:0.88rem; color:var(--accent-main);" data-i18n="idx.mod2.cta">เข้าสู่บทเรียน, TDT Calculator &amp; HACCP Stepper →</span>
+        </a>
+
+        <a href="fermentation.html" class="card card-interactive card-accent-emerald" style="color:inherit;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.5rem;">
+            <span class="badge badge-emerald">Module 3 • Parts 5, 8</span>
+            <span class="mono" style="font-size:0.8rem; color:var(--text-light);">Hrs 30–34, 54–60</span>
+          </div>
+          <h3 data-i18n="idx.mod3.h">3. จุลินทรีย์ที่มีประโยชน์ อาหารหมัก และสารเชิงหน้าที่</h3>
+          <p style="font-size:0.9rem; color:var(--text-muted);" data-i18n="idx.mod3.p">
+            Prebiotics &amp; Probiotics, เอนไซม์จุลินทรีย์ในอุตสาหกรรมอาหาร, กล้าเชื้อดั้งเดิมและเชื้อบริสุทธิ์
+            กระบวนการหมักจากพืชและสัตว์ (ข้าวหมาก กิมจิ ชิโอะปัง ซีอิ๊ว ไส้กรอกเปรี้ยว กรีกโยเกิร์ต)
+          </p>
+          <span style="font-weight:700; font-size:0.88rem; color:var(--emerald-safe);" data-i18n="idx.mod3.cta">เข้าสู่บทเรียน &amp; Fermented Matrix →</span>
+        </a>
+
+        <a href="schedule-lab.html" class="card card-interactive card-accent-amber" style="color:inherit;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.5rem;">
+            <span class="badge badge-amber">Module 4 • Schedule, 29 Labs &amp; Quiz</span>
+            <span class="mono" style="font-size:0.8rem; color:var(--text-light);">60 Hrs + 28 Lab Sessions</span>
+          </div>
+          <h3 data-i18n="idx.mod4.h">4. ตารางสอน ปฏิบัติการ ทัศนศึกษา และแบบทดสอบทบทวน</h3>
+          <p style="font-size:0.9rem; color:var(--text-muted);" data-i18n="idx.mod4.p">
+            ตารางบรรยายรายชั่วโมง (กรองตาม Part/สอบ), ปฏิบัติการ 29 หัวข้อ รวมถึงสำรวจสุขาภิบาลโรงช้าง ม.อ.,
+            ทัศนศึกษา บ.แมนเอฯ &amp; โรงงานซีอิ๊วตราดอกบัว, กรณีศึกษา 10 อุตสาหกรรม และคลังข้อสอบปรนัย
+          </p>
+          <span style="font-weight:700; font-size:0.88rem; color:var(--amber-warn);" data-i18n="idx.mod4.cta">เปิดตารางสอน &amp; ทำแบบทดสอบ →</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Assessment & Exams -->
+    <section class="section" id="assessment">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">Evaluation &amp; Exams</span>
+          <h2 data-i18n="idx.eval.h">สัดส่วนการวัดผล เกณฑ์เกรด และกำหนดการสอบ</h2>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3 data-i18n="idx.eval.sub1">สัดส่วนการประเมินผล (รวม 100%)</h3>
+          <div class="progress-stacked" aria-label="Assessment breakdown">
+            <div class="seg-theory" title="Theory 60%"></div>
+            <div class="seg-active" title="Active Learning 22%"></div>
+            <div class="seg-lab" title="Lab 15%"></div>
+            <div class="seg-attend" title="Attendance 3%"></div>
+          </div>
+
+          <table>
+            <thead>
+              <tr>
+                <th data-i18n="idx.eval.th1">กิจกรรมประเมินผล</th>
+                <th data-i18n="idx.eval.th2">รายละเอียด</th>
+                <th data-i18n="idx.eval.th3">สัดส่วน</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="badge badge-navy" data-i18n="idx.eval.r1a">1. ภาคทฤษฎี</span></td>
+                <td data-i18n="idx.eval.r1b">สอบกลางภาค (17 หัวข้อ), สอบนอกตาราง (18 หัวข้อ), สอบปลายภาค (17 หัวข้อ)</td>
+                <td><strong>60%</strong></td>
+              </tr>
+              <tr>
+                <td><span class="badge badge-amber" data-i18n="idx.eval.r2a">2. ภาคปฏิบัติ</span></td>
+                <td data-i18n="idx.eval.r2b">กิจกรรมในชั้น สอบย่อย งานที่ได้รับมอบหมาย <em>(แต่ละปฏิบัติการคิดเป็นเกณฑ์ 12%)</em></td>
+                <td><strong>15%</strong></td>
+              </tr>
+              <tr>
+                <td><span class="badge badge-emerald" data-i18n="idx.eval.r3a">3. การเข้าชั้นเรียน</span></td>
+                <td data-i18n="idx.eval.r3b">การเข้าชั้นเรียนและการมีส่วนร่วมในกิจกรรมการเรียนการสอน</td>
+                <td><strong>3%</strong></td>
+              </tr>
+              <tr>
+                <td><span class="badge badge-teal" data-i18n="idx.eval.r4a">4. Active Learning</span></td>
+                <td data-i18n="idx.eval.r4b">
+                  • 4.1 Brainstorming (WH, SD, OS, PM — 8 ครั้งๆ ละ 1%) = 8%<br>
+                  • 4.2 Analyze Case Study "GHP &amp; HACCP system" = 14%
+                </td>
+                <td><strong>22%</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="card">
+          <h3 data-i18n="idx.exam.h">กำหนดการสอบ 3 ครั้ง &amp; เกณฑ์ระดับขั้น</h3>
+          <div class="table-wrap" style="margin-bottom:1.1rem;">
+            <table>
+              <thead>
+                <tr>
+                  <th data-i18n="idx.exam.th1">การสอบ</th>
+                  <th data-i18n="idx.exam.th2">กำหนดการ</th>
+                  <th data-i18n="idx.exam.th3">ขอบเขตหัวข้อบรรยาย</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="row-exam">
+                  <td><strong data-i18n="idx.exam.r1a">สอบครั้งที่ 1 (กลางภาค)</strong></td>
+                  <td data-i18n="idx.exam.r1b">9–17 ม.ค. 70</td>
+                  <td data-i18n="idx.exam.r1c">ชั่วโมงที่ 2–5, 7–15, 17–20 (17 หัวข้อ)</td>
+                </tr>
+                <tr class="row-exam">
+                  <td><strong data-i18n="idx.exam.r2a">สอบครั้งที่ 2 (นอกตาราง)</strong></td>
+                  <td data-i18n="idx.exam.r2b">27 ก.พ. 70</td>
+                  <td data-i18n="idx.exam.r2c">ชั่วโมงที่ 22–28, 30–33, 35–41 (18 หัวข้อ)</td>
+                </tr>
+                <tr class="row-exam">
+                  <td><strong data-i18n="idx.exam.r3a">สอบครั้งที่ 3 (ปลายภาค)</strong></td>
+                  <td data-i18n="idx.exam.r3b">14–25 มี.ค. (ภาค 2/2569)</td>
+                  <td data-i18n="idx.exam.r3c">ชั่วโมงที่ 43–52, 53–59 (17 หัวข้อ)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h4 style="font-size:0.95rem;" data-i18n="idx.grade.h">เกณฑ์การให้ระดับขั้น (หลักสูตรจุลชีววิทยา)</h4>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>A</th><th>B+</th><th>B</th><th>C+</th><th>C</th><th>D+</th><th>D</th><th>E</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>≥ 80%</td><td>75–79</td><td>70–74</td><td>60–69</td><td>50–59</td><td>45–49</td><td>40–44</td><td>&lt; 40%</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ELOs & CLOs Accordion -->
+    <section class="section" id="elos">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">Expected Learning Outcomes</span>
+          <h2 data-i18n="idx.elo.h">ผลการเรียนรู้ที่คาดหวัง (ELOs &amp; CLOs)</h2>
+        </div>
+        <span class="badge badge-indigo" data-i18n="idx.elo.badge">7 ด้านหลักสูตรจุลชีววิทยา</span>
+      </div>
+
+      <div class="accordion-group">
+        <div class="accordion-item open">
+          <button class="accordion-trigger" type="button">
+            <span>ELO 1: ปฏิบัติตนด้วยความซื่อสัตย์และรับผิดชอบในหน้าที่ต่อตนเองและสังคม (CLOs 1.1–1.5)</span>
+            <span class="accordion-icon">+</span>
+          </button>
+          <div class="accordion-body">
+            <ul>
+              <li><strong>CLO 1.1–1.2:</strong> ซื่อสัตย์ในการทำข้อสอบและในการทำรายงานผลปฏิบัติการ (ไม่คัดลอกรายงาน)</li>
+              <li><strong>CLO 1.3–1.4:</strong> รับผิดชอบในการส่งงานตรงเวลา (รายงานปฏิบัติการ และรายงานระดมสมอง) และรับผิดชอบในการทำงานกลุ่มและนำเสนอหน้าชั้นเรียน</li>
+              <li><strong>CLO 1.5:</strong> รับผิดชอบในการมาเข้าเรียนและเข้ามาทำปฏิบัติการ</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-trigger" type="button">
+            <span>ELO 2: แสดงออกถึงความเสียสละมีจิตสาธารณะ (CLOs 2.1–2.3)</span>
+            <span class="accordion-icon">+</span>
+          </button>
+          <div class="accordion-body">
+            <ul>
+              <li><strong>CLO 2.1–2.2:</strong> ช่วยเหลืองานกลุ่ม และช่วยทำความสะอาดอุปกรณ์และเครื่องมือเครื่องใช้ของกลุ่ม</li>
+              <li><strong>CLO 2.3:</strong> แสดงพฤติกรรมที่คำนึงถึงความปลอดภัยในการใช้เชื้อจุลินทรีย์ระหว่างทำปฏิบัติการ</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-trigger" type="button">
+            <span>ELO 3: ปฏิบัติเทคนิคพื้นฐานทางจุลชีววิทยาที่นำไปสู่การปฏิบัติงานจริง (CLOs 3.1–3.6)</span>
+            <span class="accordion-icon">+</span>
+          </button>
+          <div class="accordion-body">
+            <ul>
+              <li><strong>CLO 3.1–3.3:</strong> ตรวจหาและคำนวณจำนวนจุลินทรีย์สำคัญ จุลินทรีย์ก่อการเน่าเสีย และแบคทีเรียก่อโรคทางเดินอาหารทั้งวิธีดั้งเดิมและวิธีรวดเร็ว</li>
+              <li><strong>CLO 3.4–3.6:</strong> นำจุลินทรีย์มาใช้ประโยชน์ในการทำอาหารหมัก มีความตระหนักด้านการผลิตอาหารปลอดภัย และอธิบายประเภทอันตรายกับมาตรการควบคุมในวัตถุดิบและกระบวนการผลิตได้</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-trigger" type="button">
+            <span>ELO 4: ประยุกต์ใช้ความรู้ทางจุลชีววิทยาในการปฏิบัติงานได้อย่างถูกต้องตามหลักวิชาการ (CLOs 4.1–4.3)</span>
+            <span class="accordion-icon">+</span>
+          </button>
+          <div class="accordion-body">
+            <ul>
+              <li><strong>CLO 4.1:</strong> นำความรู้จากการหาค่า TDT, D-value, Z-value และ F₀ ไปประยุกต์ใช้กับการควบคุมจุลินทรีย์ด้วยความร้อนในอุตสาหกรรมอาหาร</li>
+              <li><strong>CLO 4.2:</strong> เลือกใช้วิธีการควบคุมจุลินทรีย์ (ความร้อน ความเย็น รังสี การทำแห้ง สารเคมี และเทคโนโลยีผสมผสาน/Hurdle concept) ได้เหมาะสม</li>
+              <li><strong>CLO 4.3:</strong> เลือกวิธีการที่เหมาะสมในการวิเคราะห์จุลินทรีย์ชนิดต่างๆ ในอาหารแต่ละประเภท</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-trigger" type="button">
+            <span>ELO 5–7: คุณภาพห้องปฏิบัติการ การแก้ปัญหาชุมชน (โรงช้าง ม.อ.) และการใช้เทคโนโลยีสารสนเทศ</span>
+            <span class="accordion-icon">+</span>
+          </button>
+          <div class="accordion-body">
+            <ul>
+              <li><strong>ELO 5 (CLO 5.1):</strong> ปฏิบัติงานตามหลักการคุณภาพและความปลอดภัยในการใช้จุลินทรีย์ทั้งในห้องปฏิบัติการและโรงงานอุตสาหกรรม</li>
+              <li><strong>ELO 6 (CLO 6.1–6.2):</strong> สำรวจสุขาภิบาลร้านอาหารตามข้อกำหนดกรมอนามัยและตรวจคุณภาพจุลชีววิทยาภาคสนาม ณ ศูนย์อาหารโรงช้าง ม.สงขลานครินทร์ พร้อมส่งรายงานปรับปรุงคุณภาพ และวิเคราะห์ HACCP Flow Diagram ในอุตสาหกรรมอาหารประเภทต่างๆ</li>
+              <li><strong>ELO 7 (CLO 7.1):</strong> ใช้เทคโนโลยีสารสนเทศค้นคว้าข้อมูลวิชาการ บทความวิจัยทันสมัย เขียนรายงานปฏิบัติการ และส่งงานผ่าน LMS</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- References -->
+    <section class="section" id="references">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">References</span>
+          <h2 data-i18n="idx.ref.h">เอกสารอ้างอิงและตำราประกอบการเรียน</h2>
+        </div>
+      </div>
+      <div class="card">
+        <ol style="font-size:0.92rem; color:var(--text-muted); margin-bottom:0;">
+          <li>Arvanitoyannis, S.I. 2009. <em>HACCP and ISO 22000 Application to Foods of Animal Origin</em>. Wiley-Blackwell. 561 pp.</li>
+          <li>Bamforth, C.W. and Cook, D.J. 2019. <em>Food, Fermentation, and Micro-organisms</em> (2nd ed.). Wiley-Blackwell. 259 pp.</li>
+          <li>Doyle, M.P. and Diez-Gonzalez, F. 2019. <em>Food Microbiology: Fundamentals and Frontiers</em> (5th ed.). ASM Press. 1087 pp.</li>
+          <li>Hutkins, R. 2019. <em>Microbiology and Technology of Fermented Foods</em> (2nd ed.). Wiley-Blackwell. 618 pp.</li>
+          <li>Marriott, N.G., Schilling, M.W. and Gravani, R.B. 2018. <em>Principles of Food Sanitation</em> (6th ed.). Springer. 458 pp.</li>
+          <li>คู่มือปฏิบัติการจุลชีววิทยาอาหารหมัก 2557. ภาควิชาจุลชีววิทยา คณะวิทยาศาสตร์ มหาวิทยาลัยสงขลานครินทร์.</li>
+          <li>คู่มือปฏิบัติการจุลชีววิทยาทางอาหาร 2557. ภาควิชาจุลชีววิทยา คณะวิทยาศาสตร์ มหาวิทยาลัยสงขลานครินทร์.</li>
+        </ol>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <h3 data-i18n="footer.title">326-321 ชุดวิชาจุลชีววิทยาทางอาหารและระบบความปลอดภัย</h3>
+        <p style="font-size:0.88rem; margin-bottom:0.5rem;" data-i18n="footer.program">
+          สาขาวิทยาศาสตร์ชีวภาพ หลักสูตรจุลชีววิทยา คณะวิทยาศาสตร์ มหาวิทยาลัยสงขลานครินทร์ (ภาคการศึกษาที่ 2/2569)
+        </p>
+        <p style="font-size:0.85rem; margin-bottom:0;" data-i18n="footer.coord">
+          ผู้สอน: ผศ.ดร.สาวิตรี ดือราแม · ห้อง PR527 · Email: <a href="mailto:sawitree.d@psu.ac.th" style="color:var(--accent-bright);">sawitree.d@psu.ac.th</a>
+        </p>
+      </div>
+      <div>
+        <h4 data-i18n="footer.pages">หน้าบทเรียน</h4>
+        <ul class="footer-links">
+          <li><a href="index.html" data-i18n="footer.link.home">หน้าหลัก &amp; ภาพรวมรายวิชา</a></li>
+          <li><a href="microbiology.html" data-i18n="footer.link.micro">จุลชีววิทยาและโรคอาหาร</a></li>
+          <li><a href="safety-systems.html" data-i18n="footer.link.safety">ระบบความปลอดภัย &amp; ควบคุมเชื้อ</a></li>
+          <li><a href="fermentation.html" data-i18n="footer.link.ferment">อาหารหมัก &amp; สารเชิงหน้าที่</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer.tools">การเรียนและปฏิบัติการ</h4>
+        <ul class="footer-links">
+          <li><a href="schedule-lab.html#lecture-schedule" data-i18n="footer.link.lec">ตารางสอนภาคบรรยาย 60 ชม.</a></li>
+          <li><a href="schedule-lab.html#lab-schedule" data-i18n="footer.link.lab">ตารางปฏิบัติการ 29 Lab</a></li>
+          <li><a href="schedule-lab.html#quiz-section" data-i18n="footer.link.quiz">แบบทดสอบทบทวนบทเรียน</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Prince of Songkla University • Faculty of Science • Microbiology Program</span>
+      <span data-i18n="footer.updated">อ้างอิงรายละเอียดรายวิชา มคอ.3 ปรับปรุง 24 ตุลาคม 2569</span>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

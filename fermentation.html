@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="th" data-theme="light" data-template="bio-teal">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Module 3: จุลินทรีย์ที่มีประโยชน์ อาหารหมัก และสารเชิงหน้าที่ | 326-321 ม.อ.</title>
+  <script>
+    (function(){
+      var h=document.documentElement;
+      var t=localStorage.getItem('psu326_theme'); if(t) h.setAttribute('data-theme',t);
+      var p=localStorage.getItem('psu326_template'); if(p) h.setAttribute('data-template',p);
+      var l=localStorage.getItem('psu326_lang'); if(l) h.setAttribute('lang',l);
+      var f=localStorage.getItem('psu326_fontIdx');
+      var s=[14.5,16,18,20]; if(f!==null && s[f]) h.style.fontSize=s[f]+'px';
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Sans+Thai:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="utility-bar">
+      <div class="utility-inner">
+        <div class="utility-meta">
+          <span>🔬</span>
+          <span data-i18n="util.meta">คณะวิทยาศาสตร์ ม.สงขลานครินทร์ • หลักสูตรจุลชีววิทยา ชั้นปีที่ 3–4</span>
+        </div>
+        <div class="utility-controls">
+          <div class="ctrl-group">
+            <span class="ctrl-label" data-i18n="util.template">ธีมเว็บ:</span>
+            <select id="templateSelect" class="ctrl-select" aria-label="เลือก Template">
+              <option value="bio-teal" data-i18n="util.tpl.bioteal">Bio-Teal Lab</option>
+              <option value="gram-stain" data-i18n="util.tpl.gram">Gram Stain</option>
+              <option value="biosafety-pro" data-i18n="util.tpl.biosafety">Biosafety Pro</option>
+            </select>
+          </div>
+          <div class="ctrl-group">
+            <button type="button" id="themeToggle" class="ctrl-btn">☀️ <span>กลางวัน</span></button>
+          </div>
+          <div class="ctrl-group">
+            <button type="button" id="langThBtn" class="ctrl-btn active">TH</button>
+            <button type="button" id="langEnBtn" class="ctrl-btn">EN</button>
+          </div>
+          <div class="ctrl-group">
+            <button type="button" id="fontDecBtn" class="ctrl-btn">A-</button>
+            <button type="button" id="fontResetBtn" class="ctrl-btn">A (100%)</button>
+            <button type="button" id="fontIncBtn" class="ctrl-btn">A+</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <nav class="nav-container" aria-label="เมนูหลัก">
+      <a class="brand" href="index.html">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"></circle>
+            <circle cx="9.5" cy="10" r="1.5" fill="currentColor"></circle>
+            <circle cx="14.5" cy="13.5" r="2" fill="currentColor"></circle>
+            <path d="M13 7.5c1.5 0 2.5 1 2.5 2.5"></path>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title" data-i18n="brand.title">326-321 จุลชีววิทยาทางอาหารและระบบความปลอดภัย</span>
+          <span class="brand-sub" data-i18n="brand.sub">หลักสูตรจุลชีววิทยา คณะวิทยาศาสตร์ ม.อ.</span>
+        </span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="เปิดเมนู" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" data-i18n="nav.home">หน้าหลัก</a></li>
+        <li><a href="microbiology.html" data-i18n="nav.micro">จุลชีววิทยาและโรคอาหาร</a></li>
+        <li><a href="safety-systems.html" data-i18n="nav.safety">ระบบความปลอดภัย &amp; ควบคุมเชื้อ</a></li>
+        <li><a href="fermentation.html" class="active" data-i18n="nav.ferment">อาหารหมัก &amp; สารเชิงหน้าที่</a></li>
+        <li><a href="schedule-lab.html" data-i18n="nav.schedule">ตารางสอน ปฏิบัติการ &amp; Quiz</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero hero-compact">
+    <svg class="hero-microbe-art" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+      <circle cx="100" cy="100" r="88" stroke="currentColor" stroke-width="2" stroke-dasharray="6 4"/>
+      <circle cx="80" cy="95" r="18" stroke="currentColor" stroke-width="2.5"/>
+      <circle cx="118" cy="106" r="14" stroke="currentColor" stroke-width="2.5"/>
+      <circle cx="96" cy="68" r="10" stroke="currentColor" stroke-width="2"/>
+    </svg>
+    <div class="hero-inner">
+      <div class="pill-row">
+        <span class="hero-pill">Part 5 (Hrs 30–34)</span>
+        <span class="hero-pill">Part 8 (Hrs 54–60)</span>
+        <span class="hero-pill">Labs 19–25 &amp; Soy Sauce Field Trip</span>
+      </div>
+      <h1 data-i18n="fer.hero.h">จุลินทรีย์ที่มีประโยชน์ อาหารหมัก และสารประกอบเชิงหน้าที่</h1>
+      <p class="hero-en">Prebiotics, Probiotics, Microbial Enzymes, Starter Cultures &amp; Plant/Animal Fermented Foods</p>
+      <p class="hero-desc" data-i18n="fer.hero.desc">
+        ศึกษาการประยุกต์ใช้จุลินทรีย์เพื่อสร้างมูลค่าเพิ่มทางอุตสาหกรรมอาหาร ทั้งส่วนประกอบเชิงหน้าที่ (Functional Ingredients)
+        เอนไซม์จุลินทรีย์ กล้าเชื้อดั้งเดิมและเชื้อบริสุทธิ์ ตลอดจนชีวเคมีของการหมักอาหารจากพืชและสัตว์ที่เชื่อมโยงกับปฏิบัติการจริง
+      </p>
+    </div>
+  </section>
+
+  <div class="quick-nav">
+    <div class="quick-nav-inner">
+      <span class="quick-nav-label">Jump to:</span>
+      <a href="#part5" class="chip-link" data-i18n="fer.q1">Part 5: Prebiotics, Probiotics &amp; Enzymes</a>
+      <a href="#part8-principles" class="chip-link" data-i18n="fer.q2">Part 8: กล้าเชื้อ &amp; หลักการหมัก</a>
+      <a href="#fermented-matrix" class="chip-link" data-i18n="fer.q3">อาหารหมักจากพืชและสัตว์ (Lab 19–25)</a>
+    </div>
+  </div>
+
+  <main class="container">
+
+    <!-- PART 5 -->
+    <section class="section" id="part5">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">Part 5 • Lecture Hrs 30–34 (ผศ.ดร.วิลานี)</span>
+          <h2 data-i18n="fer.p5.h">สารประกอบเชิงหน้าที่และเอนไซม์จากจุลินทรีย์ในอุตสาหกรรมอาหาร</h2>
+        </div>
+        <span class="badge badge-emerald">Exam 2 Scope: Hrs 30–33</span>
+      </div>
+
+      <div class="grid-2" style="margin-bottom:1.5rem;">
+        <div class="card card-accent-emerald">
+          <h3>Probiotics, Prebiotics, Synbiotics &amp; Postbiotics</h3>
+          <ul style="font-size:0.9rem; color:var(--text-muted); margin-bottom:0;">
+            <li><strong>Probiotics (ISAPP):</strong> จุลินทรีย์มีชีวิตที่เมื่อได้รับในปริมาณที่เพียงพอ (&ge; 10<sup>6</sup>–10<sup>7</sup> CFU/g หรือ mL ณ วันบริโภค) จะก่อประโยชน์ต่อสุขภาพผู้บริโภค เช่น <em>Lacticaseibacillus rhamnosus</em>, <em>Bifidobacterium</em> spp., <em>Saccharomyces boulardii</em></li>
+            <li><strong>เกณฑ์คัดเลือก Probiotics:</strong> ปลอดภัย (GRAS/QPS), ทนกรดในกระเพาะอาหาร (pH 2–3) และเกลือน้ำดี, ยึดเกาะเยื่อบุลำไส้ได้, สร้างสารต้านเชื้อก่อโรค (Bacteriocins, Organic acids)</li>
+            <li><strong>Prebiotics:</strong> สารตั้งต้นที่ไม่ถูกย่อยในทางเดินอาหารส่วนบน แต่ถูกเลือกหมักโดยจุลินทรีย์ที่มีประโยชน์ในลำไส้ใหญ่ เช่น Inulin, Fructooligosaccharides (FOS), Galactooligosaccharides (GOS), XOS และ Resistant starch เกิด SCFAs (Acetate, Propionate, Butyrate)</li>
+            <li><strong>Synbiotics &amp; Postbiotics:</strong> การผสาน Probiotic + Prebiotic และการใช้เซลล์จุลินทรีย์ที่ไม่มีชีวิตหรือเมแทบอไลต์ที่ให้ผลดีต่อสุขภาพ</li>
+          </ul>
+        </div>
+
+        <div class="card card-accent-teal">
+          <h3>การประยุกต์ใช้เอนไซม์จากจุลินทรีย์ (Microbial Enzymes)</h3>
+          <p style="font-size:0.89rem; color:var(--text-muted);">
+            ข้อได้เปรียบของเอนไซม์จากจุลินทรีย์ (โดยเฉพาะ <em>Aspergillus</em>, <em>Bacillus</em>, <em>Kluyveromyces</em>, <em>Streptomyces</em>) คือผลิตได้ปริมาณมาก ควบคุมคุณภาพง่าย และปรับคุณสมบัติด้วยวิศวกรรมโปรตีนได้:
+          </p>
+          <table>
+            <thead>
+              <tr>
+                <th>เอนไซม์</th>
+                <th>แหล่งจุลินทรีย์หลัก</th>
+                <th>การประยุกต์ในอุตสาหกรรมอาหาร</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>&alpha;-Amylase / Glucoamylase</strong></td>
+                <td><em>Bacillus licheniformis</em>, <em>Aspergillus niger</em></td>
+                <td>ผลิตน้ำเชื่อมกลูโคส/HFCS, ปรับปรุงปริมาตรขนมปัง</td>
+              </tr>
+              <tr>
+                <td><strong>Pectinase / Cellulase</strong></td>
+                <td><em>Aspergillus niger</em></td>
+                <td>ทำน้ำผลไม้ใส (Clarification) และเพิ่มผลผลิตการสกัดน้ำผลไม้</td>
+              </tr>
+              <tr>
+                <td><strong>&beta;-Galactosidase (Lactase)</strong></td>
+                <td><em>Kluyveromyces lactis</em>, <em>A. oryzae</em></td>
+                <td>ผลิตนมปราศจากแล็กโทส (Lactose-free milk)</td>
+              </tr>
+              <tr>
+                <td><strong>Microbial Rennet / Protease</strong></td>
+                <td><em>Rhizomucor miehei</em>, <em>Aspergillus</em></td>
+                <td>การจับลิ่มโปรตีนเคซีนในการผลิตเนยแข็ง, ย่อยโปรตีนถั่วเหลือง</td>
+              </tr>
+              <tr>
+                <td><strong>Transglutaminase</strong></td>
+                <td><em>Streptomyces mobaraensis</em></td>
+                <td>เชื่อมพันธะโปรตีนในผลิตภัณฑ์เนื้อสัตว์ ซูริมิ และโยเกิร์ต</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- PART 8 PRINCIPLES -->
+    <section class="section" id="part8-principles">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">Part 8 • Lecture Hrs 54–60 (ผศ.ดร.สาวิตรี)</span>
+          <h2 data-i18n="fer.p8.h">หลักการหมักอาหารและกล้าเชื้อจุลินทรีย์ (Starter Cultures)</h2>
+        </div>
+        <span class="badge badge-navy">Final Scope: Hrs 53–59</span>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <h4>บทบาทของจุลินทรีย์ในอาหารหมัก</h4>
+          <ul style="font-size:0.89rem; color:var(--text-muted); margin-bottom:0;">
+            <li><strong>Biopreservation:</strong> สร้างกรดอินทรีย์ (Lactic, Acetic), เอทานอล, H<sub>2</sub>O<sub>2</sub> และ Bacteriocins (เช่น Nisin) ลด pH เพื่อยับยั้งเชื้อก่อโรค</li>
+            <li><strong>Sensory &amp; Texture:</strong> พัฒนากลิ่นรสเฉพาะ (Diacetyl, Esters, Glutamic acid) และเนื้อสัมผัส (Exopolysaccharides, Protein coagulation)</li>
+            <li><strong>Nutrition &amp; Safety:</strong> ย่อยสารต้านโภชนาการ (Phytate, Trypsin inhibitor) และสังเคราะห์วิตามิน (B-group, K<sub>2</sub>)</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h4>ชนิดของกล้าเชื้อ (Inoculum Types)</h4>
+          <ul style="font-size:0.89rem; color:var(--text-muted); margin-bottom:0;">
+            <li><strong>Natural / Spontaneous:</strong> อาศัยเชื้อประจำถิ่นในวัตถุดิบ (เช่น กิมจิ ผักดองพื้นบ้าน) เสี่ยงต่อความแปรปรวนของรสชาติ</li>
+            <li><strong>Back-slopping / ลูกแป้ง:</strong> เติมอาหารหมักรุ่นก่อนหรือหัวเชื้อดั้งเดิม (เช่น ลูกแป้งข้าวหมาก) เพื่อเร่งการตั้งต้นเชื้อ</li>
+            <li><strong>Pure &amp; Mixed Defined Starters:</strong> เชื้อบริสุทธิ์คัดเลือกหรือเชื้อผสมที่กำหนดสัดส่วนแน่นอน ใช้ในระดับอุตสาหกรรมเพื่อความสม่ำเสมอและความปลอดภัย</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h4>ข้อควรระวังระดับห้องปฏิบัติการ &amp; อุตสาหกรรม</h4>
+          <ul style="font-size:0.89rem; color:var(--text-muted); margin-bottom:0;">
+            <li><strong>Bacteriophage Control:</strong> ในอุตสาหกรรมนมหมัก ต้องหมุนเวียนสายพันธุ์กล้าเชื้อ (Starter rotation) เพื่อป้องกัน Phage lysis</li>
+            <li><strong>Biogenic Amines &amp; Mycotoxins:</strong> ควบคุมสายพันธุ์ไม่ให้สร้าง Histamine/Tyramine หรือสารพิษจากรา (ใช้ <em>A. oryzae</em> แทนกลุ่มสร้าง Aflatoxin)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- FERMENTED FOODS MATRIX -->
+    <section class="section" id="fermented-matrix">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">Fermented Food Production • Plant-based &amp; Animal-based</span>
+          <h2 data-i18n="fer.mat.h">ชีววิทยาการผลิตอาหารหมักจากพืชและสัตว์ (เชื่อมโยง Lab 19–25 &amp; ทัศนศึกษา 2)</h2>
+        </div>
+      </div>
+
+      <div class="filter-bar" id="fermentFilters">
+        <button class="btn btn-soft active" data-ferment="all">All</button>
+        <button class="btn btn-soft" data-ferment="plant">Plant-based</button>
+        <button class="btn btn-soft" data-ferment="animal">Animal-based</button>
+      </div>
+
+      <div class="grid-2" id="fermentGrid">
+        <div class="card card-accent-emerald ferment-item" data-type="plant">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.4rem;">
+            <span class="badge badge-emerald">Plant-based • Lab 19 &amp; Lab 21</span>
+            <span class="mono" style="font-size:0.78rem; color:var(--text-light);">Cereal</span>
+          </div>
+          <h3>ข้าวหมาก &amp; ไอศกรีมกะทิข้าวหมาก (กล้าเชื้อลูกแป้ง)</h3>
+          <p style="font-size:0.89rem; color:var(--text-muted);">
+            <strong>จุลินทรีย์หลัก:</strong> เชื้อราสาย (<em>Amylomyces rouxii</em>, <em>Rhizopus</em> spp.) ผลิต Amylase ย่อยแป้งข้าวเหนียวเป็นน้ำตาลกลูโคส (Saccharification)
+            ร่วมกับยีสต์ (<em>Saccharomycopsis fibuligera</em>, <em>Saccharomyces cerevisiae</em>) หมักน้ำตาลบางส่วนเป็นแอลกอฮอล์และเอสเทอร์หอม และ LAB ช่วยปรับ pH ให้สมดุล
+          </p>
+        </div>
+
+        <div class="card card-accent-emerald ferment-item" data-type="plant">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.4rem;">
+            <span class="badge badge-emerald">Plant-based • Lab 22</span>
+            <span class="mono" style="font-size:0.78rem; color:var(--text-light);">Vegetable</span>
+          </div>
+          <h3>กิมจิ (Kimchi — Sequential LAB Fermentation)</h3>
+          <p style="font-size:0.89rem; color:var(--text-muted);">
+            <strong>จุลินทรีย์หลัก:</strong> ระยะแรกเกลือ 2–3% ดึงน้ำจากผักกาดขาวและยับยั้งเชื้อเน่าเสีย จากนั้น Heterofermentative LAB (<em>Leuconostoc mesenteroides</em>, <em>Weissella</em>)
+            เจริญสร้างกรดแล็กติก, CO<sub>2</sub> และ Mannitol (รสซ่าสดชื่น) ก่อนที่ <em>Lactiplantibacillus plantarum</em> จะเด่นในระยะท้ายเมื่อ pH ลดต่ำลง (~4.0–4.2)
+          </p>
+        </div>
+
+        <div class="card card-accent-emerald ferment-item" data-type="plant">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.4rem;">
+            <span class="badge badge-emerald">Plant-based • Lab 23</span>
+            <span class="mono" style="font-size:0.78rem; color:var(--text-light);">Bakery</span>
+          </div>
+          <h3>ขนมปังชิโอะปัง (Shio Pan — Yeast Fermentation)</h3>
+          <p style="font-size:0.89rem; color:var(--text-muted);">
+            <strong>จุลินทรีย์หลัก:</strong> ยีสต์ขนมปัง (<em>Saccharomyces cerevisiae</em>) ย่อยน้ำตาลผ่าน Glycolysis และ Alcoholic fermentation ได้แก๊ส CO<sub>2</sub>
+            กักเก็บในโครงข่ายกลูเตนทำให้โดฟูขึ้น พร้อมเกิดเอทานอลและสารระเหยที่ทำปฏิกิริยา Maillard ระหว่างอบ (ร่วมสอนโดย รศ.ดร.ณัฐวรรณ และ ผศ.ดร.สาวิตรี)
+          </p>
+        </div>
+
+        <div class="card card-accent-emerald ferment-item" data-type="plant">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.4rem;">
+            <span class="badge badge-emerald">Plant-based • Lab 20 (Field Trip 2)</span>
+            <span class="mono" style="font-size:0.78rem; color:var(--text-light);">Soy Protein</span>
+          </div>
+          <h3>ซีอิ๊ว (Soy Sauce — ทัศนศึกษาโรงงานซีอิ๊ว ตราดอกบัว)</h3>
+          <p style="font-size:0.89rem; color:var(--text-muted);">
+            <strong>การหมัก 2 ระยะ:</strong> (1) <strong>Koji (หมักแห้ง):</strong> เพาะรา <em>Aspergillus oryzae</em> / <em>A. sojae</em> บนถั่วเหลืองและข้าวสาลีเพื่อสร้าง Protease &amp; Amylase ย่อยโปรตีนเป็นกรดอะมิโน (Umami)
+            (2) <strong>Moromi (หมักในน้ำเกลือ ~18%):</strong> แบคทีเรียทนเค็ม <em>Tetragenococcus halophilus</em> และยีสต์ทนเค็ม <em>Zygosaccharomyces rouxii</em> สร้างกลิ่นรสเฉพาะ
+          </p>
+        </div>
+
+        <div class="card card-accent-indigo ferment-item" data-type="animal">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.4rem;">
+            <span class="badge badge-indigo">Animal-based • Lab 24</span>
+            <span class="mono" style="font-size:0.78rem; color:var(--text-light);">Meat</span>
+          </div>
+          <h3>ไส้กรอกเปรี้ยวจากอกไก่ (Fermented Poultry Sausage)</h3>
+          <p style="font-size:0.89rem; color:var(--text-muted);">
+            <strong>จุลินทรีย์หลัก:</strong> กล้าเชื้อผสมระหว่าง Lactic acid bacteria (<em>Lactiplantibacillus plantarum</em>, <em>Pediococcus pentosaceus</em>) เพื่อลด pH ลง &le; 4.6 อย่างรวดเร็ว
+            ทำให้โปรตีนไมโอไฟบริลลาร์เกิดเจลและยับยั้งเชื้อก่อโรค ร่วมกับ <em>Staphylococcus xylosus</em> / <em>S. carnosus</em> ที่ช่วยรีดิวซ์ไนเตรตและสร้างกลิ่นหอม
+          </p>
+        </div>
+
+        <div class="card card-accent-indigo ferment-item" data-type="animal">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.4rem;">
+            <span class="badge badge-indigo">Animal-based • Lab 25</span>
+            <span class="mono" style="font-size:0.78rem; color:var(--text-light);">Dairy</span>
+          </div>
+          <h3>กรีกโยเกิร์ต (Greek Yogurt — Symbiotic Starter)</h3>
+          <p style="font-size:0.89rem; color:var(--text-muted);">
+            <strong>จุลินทรีย์หลัก:</strong> ความสัมพันธ์แบบเกื้อกูลกัน (Proto-cooperation) ระหว่าง <em>Streptococcus thermophilus</em> (สร้าง Formic acid และ CO<sub>2</sub> กระตุ้น <em>L. bulgaricus</em>)
+            และ <em>Lactobacillus delbrueckii</em> subsp. <em>bulgaricus</em> (มี Protease ย่อยเคซีนให้เพปไทด์/กรดอะมิโนแก่ <em>S. thermophilus</em>) ก่อนนำมาแยกหางนม (Acid whey) ออกเพื่อให้โปรตีนเข้มข้น
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <h3 data-i18n="footer.title">326-321 ชุดวิชาจุลชีววิทยาทางอาหารและระบบความปลอดภัย</h3>
+        <p style="font-size:0.88rem; margin-bottom:0;" data-i18n="footer.program">หลักสูตรจุลชีววิทยา คณะวิทยาศาสตร์ มหาวิทยาลัยสงขลานครินทร์</p>
+      </div>
+      <div>
+        <h4 data-i18n="footer.pages">หน้าบทเรียน</h4>
+        <ul class="footer-links">
+          <li><a href="microbiology.html" data-i18n="footer.link.micro">จุลชีววิทยาและโรคอาหาร</a></li>
+          <li><a href="safety-systems.html" data-i18n="footer.link.safety">ระบบความปลอดภัย &amp; ควบคุมเชื้อ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer.tools">การเรียนและปฏิบัติการ</h4>
+        <ul class="footer-links">
+          <li><a href="schedule-lab.html" data-i18n="footer.link.lab">ตารางสอน 60 ชม. &amp; 29 ปฏิบัติการ</a></li>
+          <li><a href="schedule-lab.html#quiz-section" data-i18n="footer.link.quiz">แบบทดสอบทบทวนบทเรียน</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>326-321 Food Microbiology and Safety System</span>
+      <span>Faculty of Science, Prince of Songkla University</span>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

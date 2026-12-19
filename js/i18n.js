@@ -139,8 +139,14 @@ window.I18N_EN = {
   "mic.exp.h": "Foodborne Pathogen &amp; Indicator Explorer (Lab 11–14)",
   "mic.exp.ph": "Search organism, food, agar media...",
   "mic.det.h": "Sampling Plans, Standard Methods &amp; Rapid Detection",
+  "mic.vis1.h": "Food Microbial Morphology (1000x Gram Stain)",
+  "mic.vis1.p": "Distinguishing Gram-positive cocci (e.g., <em>S. aureus</em>) from Gram-negative bacilli (e.g., <em>Salmonella</em>, <em>E. coli</em>) alongside spoilage yeasts and molds in food ecosystems.",
+  "mic.vis2.h": "Selective &amp; Differential Agar Media",
+  "mic.vis2.p": "Diagnostic colony morphology in lab: black-centered H<sub>2</sub>S+ <em>Salmonella</em> on XLD agar, yellow/green <em>Vibrio</em> spp. on TCBS agar, and aerobic plate counts (Labs 3, 11–14).",
 
   // safety-systems.html
+  "saf.vis.h": "Critical Control Point (CCP) Monitoring &amp; Plant Sanitation",
+  "saf.vis.p": "Connecting GHP/GMP, 3 hazard categories, thermal kinetics (D, Z, F₀), and biofilm control to GHP/HACCP documentation (Labs 4–8), PSU Rong Chang survey (Lab 16), and 10 industry case studies (Labs 26–29).",
   "saf.hero.h": "Food Safety Systems, Microbial Control &amp; Industrial Sanitation",
   "saf.hero.desc": "Master food hazards (B/C/P), GHP/GMP, 7 HACCP principles, Microbiological Risk Assessment, thermal death kinetics (D, Z, F₀), Hurdle Concept, cleaning/sanitizers, and food factory wastewater treatment.",
   "saf.q1": "Part 2: Hazards, GHP &amp; MRA",
@@ -156,6 +162,8 @@ window.I18N_EN = {
   "saf.case.h": "GHP &amp; HACCP Case Studies Across 10 Food Industries",
 
   // fermentation.html
+  "fer.vis.h": "Microbial Fermented Foods &amp; Functional Products in Lab",
+  "fer.vis.p": "From traditional starter cultures to lab-scale fermented products: Khao Mak ice cream (Lab 21), Kimchi (Lab 22), Shio Pan bread (Lab 23), fermented chicken sausage (Lab 24), Greek yogurt (Lab 25), and Lotus Soy Sauce factory trip (Lab 20).",
   "fer.hero.h": "Beneficial Microorganisms, Fermented Foods &amp; Functional Ingredients",
   "fer.hero.desc": "Examine functional ingredients (Prebiotics, Probiotics), industrial microbial enzymes, traditional and defined starter cultures, and biochemistry of plant- and animal-based fermented foods.",
   "fer.q1": "Part 5: Prebiotics, Probiotics &amp; Enzymes",

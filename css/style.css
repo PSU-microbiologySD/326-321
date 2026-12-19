@@ -433,13 +433,43 @@ code, .mono {
 }
 
 .hero-glass-card {
-  background: rgba(255, 255, 255, 0.1);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(255, 255, 255, 0.24);
+  background: rgba(255, 255, 255, 0.11);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
   border-radius: var(--radius-lg);
-  padding: 1.4rem;
-  box-shadow: 0 20px 44px rgba(0, 0, 0, 0.24);
+  padding: 1.15rem;
+  box-shadow: 0 22px 48px rgba(0, 0, 0, 0.28);
+}
+
+.hero-photo-wrap {
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  margin-bottom: 0.9rem;
+  aspect-ratio: 16 / 9;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.hero-photo-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-photo-tag {
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+  background: rgba(11, 37, 69, 0.84);
+  backdrop-filter: blur(6px);
+  color: #f8fafc;
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
 }
 
 .hero-glass-header {
@@ -711,9 +741,112 @@ html[data-theme="dark"] .section-tag {
 }
 
 .card-interactive:hover {
-  transform: translateY(-2px);
-  box-shadow: var(--shadow-md);
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
   border-color: var(--accent-bright);
+}
+
+/* Visual Learning Hub Cards & Scientific Media Showcase */
+.module-card {
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.module-card-media {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: var(--bg-subtle);
+}
+
+.module-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.module-card:hover .module-card-media img {
+  transform: scale(1.05);
+}
+
+.module-card-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: rgba(11, 37, 69, 0.88);
+  color: #ffffff;
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 0.28rem 0.68rem;
+  border-radius: 999px;
+  backdrop-filter: blur(6px);
+}
+
+.module-card-body {
+  padding: 1.25rem 1.35rem 1.35rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.module-card-body h3 {
+  font-size: 1.12rem;
+  margin-bottom: 0.45rem;
+}
+
+.module-card-cta {
+  margin-top: auto;
+  padding-top: 0.5rem;
+  font-weight: 700;
+  font-size: 0.88rem;
+  color: var(--accent-main);
+}
+
+html[data-theme="dark"] .module-card-cta {
+  color: var(--accent-bright);
+}
+
+.visual-banner-card {
+  padding: 0;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1.1fr 1.2fr;
+  align-items: stretch;
+  margin-bottom: 1.5rem;
+}
+
+.visual-banner-img {
+  position: relative;
+  min-height: 220px;
+  overflow: hidden;
+}
+
+.visual-banner-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.visual-banner-content {
+  padding: 1.4rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+@media (max-width: 768px) {
+  .visual-banner-card {
+    grid-template-columns: 1fr;
+  }
+  .visual-banner-img {
+    aspect-ratio: 16 / 9;
+    min-height: 0;
+  }
 }
 
 .card-accent-teal { border-top: 4px solid var(--accent-main); }

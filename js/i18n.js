@@ -48,6 +48,11 @@ window.I18N_EN = {
   "idx.btn.start": "Start Module 1: Food Microbiology →",
   "idx.btn.safety": "GHP / HACCP & TDT Simulator",
   "idx.btn.sched": "60-Hr Lectures & 29 Labs",
+  "idx.snap.title": "Course Snapshot",
+  "idx.snap.m1": "Lectures across 8 Parts (Sci. 604)",
+  "idx.snap.m2": "Labs & Factory Field Trips (Sci. 621)",
+  "idx.snap.m3": "GHP & HACCP Industry Case Studies",
+  "idx.snap.m4": "Theory (60%) + Lab & Active Learning",
 
   "idx.info.title": "Course Information & Timetable",
   "idx.info.updated": "Last Updated: Oct 24, 2569",
